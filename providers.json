@@ -2365,6 +2365,12 @@
         "thinking": true,
         "imageInput": true
       },
+      "inclusionai/lingsante-3.1-air-vl": {
+        "contextWindow": 131072,
+        "maxTokens": 32768,
+        "thinking": true,
+        "imageInput": true
+      },
       "meituan/longcat-2.0": {
         "contextWindow": 1048756,
         "maxTokens": 262144,
@@ -4129,6 +4135,14 @@
         "thinking": true,
         "imageInput": true
       },
+      "xiaomi/mimo-v2.6-flash-mopd": {
+        "contextWindow": 1048576,
+        "maxTokens": 32768,
+        "thinking": true,
+        "imageInput": true,
+        "audioInput": true,
+        "videoInput": true
+      },
       "xiaomi/mimo-v2.6-pro": {
         "contextWindow": 1050000,
         "maxTokens": 131072,
@@ -4635,6 +4649,32 @@
         "thinkingCanDisable": false
       },
       "upstage/solar-mini4": {
+        "contextWindow": 524288,
+        "maxTokens": 131072,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "upstage/solar-mini-4-5": {
+        "contextWindow": 524288,
+        "maxTokens": 131072,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "upstage/solar-pro-4-contributor": {
         "contextWindow": 524288,
         "maxTokens": 131072,
         "thinking": true,
