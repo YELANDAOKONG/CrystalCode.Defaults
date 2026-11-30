@@ -257,33 +257,10 @@
           "max"
         ]
       },
-      "bytedance-seed/seed-1.6": {
-        "contextWindow": 262144,
-        "maxTokens": 32768,
-        "thinking": true,
-        "imageInput": true
-      },
-      "bytedance-seed/seed-1.6-flash": {
-        "contextWindow": 262144,
-        "maxTokens": 32768,
-        "thinking": true,
-        "imageInput": true
-      },
       "bytedance-seed/seed-2-1-turbo": {
         "contextWindow": 262144,
         "maxTokens": 235929,
         "thinking": true,
-        "imageInput": true
-      },
-      "bytedance-seed/seed-2.0-code": {
-        "contextWindow": 262144,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ],
         "imageInput": true
       },
       "bytedance-seed/seed-2.0-lite": {
@@ -336,11 +313,6 @@
       "cohere/command-r7b-12-2024": {
         "contextWindow": 128000,
         "maxTokens": 4000
-      },
-      "cohere/north-mini-code:free": {
-        "contextWindow": 256000,
-        "maxTokens": 64000,
-        "thinking": true
       },
       "deepseek/deepseek-chat": {
         "contextWindow": 163840,
@@ -432,12 +404,6 @@
           "high",
           "max"
         ],
-        "imageInput": true
-      },
-      "dots-studio/dots-3-note-preview:free": {
-        "contextWindow": 512000,
-        "maxTokens": 460800,
-        "thinking": true,
         "imageInput": true
       },
       "google/gemini-2.5-flash": {
@@ -649,16 +615,6 @@
         "imageInput": true,
         "videoInput": true
       },
-      "inception/mercury-3": {
-        "contextWindow": 1000000,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
       "inclusionai/ling-3.0-flash": {
         "contextWindow": 262144,
         "maxTokens": 32768,
@@ -675,22 +631,11 @@
         "maxTokens": 235929,
         "thinking": true
       },
-      "inclusionai/ling-3.2-flash:free": {
-        "contextWindow": 1048576,
-        "maxTokens": 262144,
-        "thinking": true,
-        "imageInput": true
-      },
       "inclusionai/lingsante-3.1-air-vl": {
         "contextWindow": 131072,
         "maxTokens": 32768,
         "thinking": true,
         "imageInput": true
-      },
-      "meituan/longcat-2.0": {
-        "contextWindow": 1048756,
-        "maxTokens": 262144,
-        "thinking": true
       },
       "meta-llama/llama-3.1-70b-instruct": {
         "contextWindow": 131072,
@@ -699,10 +644,6 @@
       "meta-llama/llama-3.1-8b-instruct": {
         "contextWindow": 131072,
         "maxTokens": 117964
-      },
-      "meta-llama/llama-3.2-1b-instruct": {
-        "contextWindow": 60000,
-        "maxTokens": 54000
       },
       "meta-llama/llama-3.2-3b-instruct": {
         "contextWindow": 131072,
@@ -828,32 +769,6 @@
         "contextWindow": 16384,
         "maxTokens": 14745
       },
-      "minimax/minimax-01": {
-        "contextWindow": 1000192,
-        "maxTokens": 900172,
-        "imageInput": true
-      },
-      "minimax/minimax-m1": {
-        "contextWindow": 1000000,
-        "maxTokens": 40000,
-        "thinking": true
-      },
-      "minimax/minimax-m2": {
-        "contextWindow": 204800,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingCanDisable": false
-      },
-      "minimax/minimax-m2-her": {
-        "contextWindow": 65536,
-        "maxTokens": 2048
-      },
-      "minimax/minimax-m2.1": {
-        "contextWindow": 204800,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingCanDisable": false
-      },
       "minimax/minimax-m2.5": {
         "contextWindow": 204800,
         "maxTokens": 131072,
@@ -917,11 +832,6 @@
         ],
         "imageInput": true
       },
-      "mistralai/mistral-medium-3": {
-        "contextWindow": 131072,
-        "maxTokens": 104857,
-        "imageInput": true
-      },
       "mistralai/mistral-medium-3-5": {
         "contextWindow": 262144,
         "maxTokens": 209715,
@@ -929,11 +839,6 @@
         "thinkingEfforts": [
           "high"
         ],
-        "imageInput": true
-      },
-      "mistralai/mistral-medium-3.1": {
-        "contextWindow": 131072,
-        "maxTokens": 104857,
         "imageInput": true
       },
       "mistralai/mistral-nemo": {
@@ -975,19 +880,9 @@
         "contextWindow": 32768,
         "maxTokens": 26214
       },
-      "moonshotai/kimi-k2": {
-        "contextWindow": 131072,
-        "maxTokens": 98304
-      },
       "moonshotai/kimi-k2-0905": {
         "contextWindow": 262144,
         "maxTokens": 98304
-      },
-      "moonshotai/kimi-k2-thinking": {
-        "contextWindow": 262144,
-        "maxTokens": 98304,
-        "thinking": true,
-        "thinkingCanDisable": false
       },
       "moonshotai/kimi-k2.5": {
         "contextWindow": 262144,
@@ -1933,10 +1828,6 @@
         "contextWindow": 32768,
         "maxTokens": 16384
       },
-      "qwen/qwen-2.5-7b-instruct": {
-        "contextWindow": 32768,
-        "maxTokens": 29491
-      },
       "qwen/qwen-2.5-coder-32b-instruct": {
         "contextWindow": 32768,
         "maxTokens": 29491
@@ -1958,12 +1849,6 @@
       "qwen/qwen3-235b-a22b-2507": {
         "contextWindow": 262144,
         "maxTokens": 16384
-      },
-      "qwen/qwen3-235b-a22b-thinking-2507": {
-        "contextWindow": 128000,
-        "maxTokens": 16384,
-        "thinking": true,
-        "thinkingCanDisable": false
       },
       "qwen/qwen3-30b-a3b": {
         "contextWindow": 40960,
@@ -2007,13 +1892,6 @@
       "qwen/qwen3-vl-30b-a3b-instruct": {
         "contextWindow": 262144,
         "maxTokens": 16384,
-        "imageInput": true
-      },
-      "qwen/qwen3-vl-30b-a3b-thinking": {
-        "contextWindow": 262144,
-        "maxTokens": 235929,
-        "thinking": true,
-        "thinkingCanDisable": false,
         "imageInput": true
       },
       "qwen/qwen3-vl-8b-instruct": {
@@ -2212,12 +2090,6 @@
         ],
         "imageInput": true
       },
-      "stepfun/step-3.5-flash": {
-        "contextWindow": 262144,
-        "maxTokens": 65536,
-        "thinking": true,
-        "thinkingCanDisable": false
-      },
       "stepfun/step-3.7-flash": {
         "contextWindow": 262144,
         "maxTokens": 230400,
@@ -2242,11 +2114,6 @@
         "thinkingCanDisable": false,
         "imageInput": true
       },
-      "tencent/hunyuan-a13b-instruct": {
-        "contextWindow": 131072,
-        "maxTokens": 117964,
-        "thinking": true
-      },
       "tencent/hy-mt2-1.8b": {
         "contextWindow": 8192,
         "maxTokens": 4096
@@ -2262,15 +2129,6 @@
       "tencent/hy3": {
         "contextWindow": 262144,
         "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high"
-        ]
-      },
-      "tencent/hy3-preview": {
-        "contextWindow": 262144,
-        "maxTokens": 235929,
         "thinking": true,
         "thinkingEfforts": [
           "low",
@@ -2313,20 +2171,6 @@
       "thinkingmachines/inkling-2-small": {
         "contextWindow": 1048576,
         "maxTokens": 943718,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "thinkingmachines/inkling-2-small:free": {
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
         "thinking": true,
         "thinkingEfforts": [
           "minimal",
@@ -2426,24 +2270,6 @@
         ],
         "thinkingCanDisable": false,
         "imageInput": true
-      },
-      "x-ai/grok-build-0.1": {
-        "contextWindow": 256000,
-        "maxTokens": 230400,
-        "thinking": true,
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "xiaomi/mimo-v2.5": {
-        "contextWindow": 1050000,
-        "maxTokens": 65536,
-        "thinking": true,
-        "imageInput": true
-      },
-      "xiaomi/mimo-v2.5-pro": {
-        "contextWindow": 1050000,
-        "maxTokens": 235929,
-        "thinking": true
       },
       "xiaomi/mimo-v2.6-flash": {
         "contextWindow": 1050000,
@@ -2699,32 +2525,6 @@
           "low",
           "high"
         ]
-      },
-      "inception/mercury-2": {
-        "contextWindow": 128000,
-        "maxTokens": 50000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "inception/mercury-2.5": {
-        "contextWindow": 260000,
-        "maxTokens": 65536,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "liquid/lfm-2.5-2.6b": {
-        "contextWindow": 128000,
-        "maxTokens": 8192,
-        "thinking": true,
-        "thinkingCanDisable": false
       },
       "liquid/lfm-2.5-24b-a2b": {
         "contextWindow": 128000,
@@ -3019,6 +2819,89 @@
       "writer/palmyra-x5": {
         "contextWindow": 1040000,
         "maxTokens": 8192
+      },
+      "google/gemini-4-neon": {
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "audioInput": true,
+        "videoInput": true
+      },
+      "inclusionai/ling-3.2-flash": {
+        "contextWindow": 1048576,
+        "maxTokens": 262144,
+        "thinking": true,
+        "imageInput": true
+      },
+      "kt/midm-k-3.0-pro": {
+        "contextWindow": 261795,
+        "maxTokens": 235615,
+        "thinking": true
+      },
+      "mistralai/pixtral-large-2502": {
+        "contextWindow": 128000,
+        "maxTokens": 102400,
+        "imageInput": true
+      },
+      "motif-technologies/motif-3": {
+        "contextWindow": 262144,
+        "maxTokens": 235929,
+        "thinking": true
+      },
+      "qwen/qwen4-max": {
+        "contextWindow": 1000000,
+        "maxTokens": 131072,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "imageInput": true,
+        "videoInput": true
+      },
+      "radixark/daisyrose-27b": {
+        "contextWindow": 262144,
+        "maxTokens": 235929,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "xhigh"
+        ],
+        "imageInput": true
+      },
+      "ricursiveai/ripple-65b-preview": {
+        "contextWindow": 1048576,
+        "maxTokens": 131072,
+        "thinking": true
+      },
+      "tencent/hy4-flash": {
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "thinking": true,
+        "imageInput": true
+      },
+      "thinkingmachines/inkling-2-mini": {
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ],
+        "imageInput": true
       }
     }
   }

@@ -844,6 +844,21 @@
           "imageInput": true,
           "audioInput": true,
           "videoInput": true
+        },
+        "gemini-4-neon": {
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true
         }
       }
     },
@@ -915,25 +930,6 @@
           ],
           "thinkingCanDisable": false
         },
-        "glm-5": {
-          "contextWindow": 204800,
-          "maxTokens": 131072,
-          "thinking": true
-        },
-        "glm-5.1": {
-          "contextWindow": 204800,
-          "maxTokens": 131072,
-          "thinking": true
-        },
-        "glm-5.2": {
-          "contextWindow": 1000000,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high",
-            "max"
-          ]
-        },
         "glm-5.3": {
           "contextWindow": 1000000,
           "maxTokens": 131072,
@@ -957,54 +953,10 @@
           "thinkingCanDisable": false,
           "imageInput": true
         },
-        "glm-5.3-flash-free": {
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "high",
-            "max"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "videoInput": true
-        },
         "iceman-free": {
           "contextWindow": 262144,
           "maxTokens": 131072,
           "thinking": true
-        },
-        "inkling-2-small-free": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "max"
-          ],
-          "imageInput": true
-        },
-        "longcat-2.5-free": {
-          "contextWindow": 1000000,
-          "maxTokens": 262144,
-          "thinking": true,
-          "imageInput": true
-        },
-        "kimi-k2.5": {
-          "contextWindow": 262144,
-          "maxTokens": 65536,
-          "thinking": true,
-          "imageInput": true
-        },
-        "kimi-k2.6": {
-          "contextWindow": 262144,
-          "maxTokens": 65536,
-          "thinking": true,
-          "imageInput": true
         },
         "kimi-k2.7-code": {
           "contextWindow": 262144,
@@ -1045,21 +997,6 @@
           "thinking": true,
           "imageInput": true
         },
-        "minimax-m3.1-flash-free": {
-          "contextWindow": 1000000,
-          "maxTokens": 512000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "videoInput": true
-        },
         "mistral-large-4": {
           "contextWindow": 524288,
           "maxTokens": 262144,
@@ -1092,6 +1029,40 @@
           "maxTokens": 131072,
           "thinking": true,
           "imageInput": true
+        },
+        "hy4-flash-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "high"
+          ],
+          "imageInput": true
+        },
+        "kimi-k3.1-pro": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "seaglass-alpha-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
         }
       }
     }

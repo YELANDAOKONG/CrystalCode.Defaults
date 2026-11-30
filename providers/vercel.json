@@ -187,6 +187,31 @@
           "xhigh"
         ],
         "imageInput": true
+      },
+      "google/gemini-4-neon": {
+        "contextWindow": 1000000,
+        "maxTokens": 1000000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "videoInput": true
+      },
+      "alibaba/qwen4-max": {
+        "contextWindow": 1000000,
+        "maxTokens": 384000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "xhigh"
+        ],
+        "imageInput": true
       }
     }
   }
