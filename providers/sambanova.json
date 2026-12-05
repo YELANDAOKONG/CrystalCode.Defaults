@@ -6,16 +6,6 @@
     "replayReasoningContent": true,
     "tokenLimit": "max_tokens",
     "models": {
-      "MiniMax-M3": {
-        "contextWindow": 1048576,
-        "maxTokens": 524288,
-        "thinking": true
-      },
-      "DeepSeek-V3.1": {
-        "contextWindow": 131072,
-        "maxTokens": 7168,
-        "thinking": true
-      },
       "gpt-oss-120b": {
         "contextWindow": 131072,
         "maxTokens": 131072,
@@ -32,6 +22,14 @@
         "maxTokens": 262144,
         "imageInput": true,
         "videoInput": true
+      },
+      "GLM-5.3": {
+        "contextWindow": 131072,
+        "maxTokens": 131072
+      },
+      "MiniMax-M3.1-Flash": {
+        "contextWindow": 1048576,
+        "maxTokens": 1048576
       }
     }
   }

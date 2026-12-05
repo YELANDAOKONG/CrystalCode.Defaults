@@ -1,8 +1,7 @@
 {
   "openai": {
-    "protocol": "openai",
+    "protocol": "responses",
     "baseUri": "https://api.openai.com/v1/",
-    "tokenLimit": "max_completion_tokens",
     "models": {
       "chat-latest": {
         "contextWindow": 400000,
@@ -156,6 +155,22 @@
           "fast"
         ]
       },
+      "gpt-5.2-pro": {
+        "contextWindow": 400000,
+        "maxTokens": 128000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "serviceTiers": [
+          "auto",
+          "default"
+        ]
+      },
       "gpt-5.4": {
         "contextWindow": 1050000,
         "contextWindows": [
@@ -178,6 +193,27 @@
         ],
         "speeds": [
           "fast"
+        ]
+      },
+      "gpt-5.4-pro": {
+        "contextWindow": 1050000,
+        "contextWindows": [
+          272000,
+          1050000
+        ],
+        "maxTokens": 128000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "serviceTiers": [
+          "auto",
+          "default",
+          "flex"
         ]
       },
       "gpt-5.4-mini": {
@@ -239,6 +275,27 @@
         ],
         "speeds": [
           "fast"
+        ]
+      },
+      "gpt-5.5-pro": {
+        "contextWindow": 1050000,
+        "contextWindows": [
+          272000,
+          1050000
+        ],
+        "maxTokens": 128000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "serviceTiers": [
+          "auto",
+          "default",
+          "flex"
         ]
       },
       "gpt-5.6": {
@@ -489,8 +546,7 @@
         "imageInput": true,
         "serviceTiers": [
           "auto",
-          "default",
-          "flex"
+          "default"
         ],
         "speeds": [
           "fast",
@@ -516,8 +572,7 @@
         "imageInput": true,
         "serviceTiers": [
           "auto",
-          "default",
-          "flex"
+          "default"
         ],
         "speeds": [
           "fast",

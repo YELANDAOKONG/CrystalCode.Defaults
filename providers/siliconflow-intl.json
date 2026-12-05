@@ -9,10 +9,6 @@
         "contextWindow": 262000,
         "maxTokens": 262000
       },
-      "MiniMaxAI/MiniMax-M2.5": {
-        "contextWindow": 197000,
-        "maxTokens": 131000
-      },
       "MiniMaxAI/MiniMax-M3": {
         "contextWindow": 1048576,
         "maxTokens": 131000,
@@ -30,11 +26,6 @@
       "Qwen/Qwen3-14B": {
         "contextWindow": 131000,
         "maxTokens": 131000,
-        "thinking": true
-      },
-      "Qwen/Qwen3-235B-A22B-Thinking-2507": {
-        "contextWindow": 262000,
-        "maxTokens": 262000,
         "thinking": true
       },
       "Qwen/Qwen3-30B-A3B-Instruct-2507": {
@@ -55,19 +46,9 @@
         "contextWindow": 262000,
         "maxTokens": 262000
       },
-      "Qwen/Qwen3-Coder-480B-A35B-Instruct": {
-        "contextWindow": 262000,
-        "maxTokens": 262000
-      },
       "Qwen/Qwen3-VL-30B-A3B-Instruct": {
         "contextWindow": 262000,
         "maxTokens": 262000,
-        "imageInput": true
-      },
-      "Qwen/Qwen3-VL-30B-A3B-Thinking": {
-        "contextWindow": 262000,
-        "maxTokens": 262000,
-        "thinking": true,
         "imageInput": true
       },
       "Qwen/Qwen3-VL-32B-Instruct": {
@@ -99,18 +80,6 @@
         "imageInput": true
       },
       "Qwen/Qwen3.5-35B-A3B": {
-        "contextWindow": 262144,
-        "maxTokens": 65536,
-        "thinking": true,
-        "imageInput": true
-      },
-      "Qwen/Qwen3.5-397B-A17B": {
-        "contextWindow": 262144,
-        "maxTokens": 65536,
-        "thinking": true,
-        "imageInput": true
-      },
-      "Qwen/Qwen3.5-4B": {
         "contextWindow": 262144,
         "maxTokens": 65536,
         "thinking": true,
@@ -201,10 +170,6 @@
           "max"
         ]
       },
-      "google/gemma-4-12B-it": {
-        "contextWindow": 262144,
-        "maxTokens": 262144
-      },
       "google/gemma-4-26B-A4B-it": {
         "contextWindow": 262144,
         "maxTokens": 262144
@@ -248,12 +213,6 @@
         "thinkingCanDisable": false,
         "imageInput": true
       },
-      "nex-agi/Nex-N2-Pro": {
-        "contextWindow": 262144,
-        "maxTokens": 256000,
-        "thinking": true,
-        "imageInput": true
-      },
       "openai/gpt-oss-120b": {
         "contextWindow": 131000,
         "maxTokens": 8000,
@@ -262,16 +221,6 @@
       "openai/gpt-oss-20b": {
         "contextWindow": 131000,
         "maxTokens": 8000
-      },
-      "stepfun-ai/Step-3.5-Flash": {
-        "contextWindow": 262000,
-        "maxTokens": 262000,
-        "thinking": true
-      },
-      "tencent/Hunyuan-A13B-Instruct": {
-        "contextWindow": 131000,
-        "maxTokens": 131000,
-        "thinking": true
       },
       "tencent/Hy3": {
         "contextWindow": 262144,

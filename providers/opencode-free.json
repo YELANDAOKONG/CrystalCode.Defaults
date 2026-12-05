@@ -1,128 +1,100 @@
 {
-  "opencode-free": {
-    "protocol": "openai",
-    "baseUri": "https://opencode.ai/zen/v1/",
-    "replayReasoningContent": true,
-    "tokenLimit": "max_tokens",
-    "models": {
-      "beam-free": {
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false
-      },
-      "big-pickle": {
-        "contextWindow": 200000,
-        "maxTokens": 32000,
-        "thinking": true
-      },
-      "deepseek-v4.1-flash-free": {
-        "contextWindow": 200000,
-        "maxTokens": 32000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "imageInput": true
-      },
-      "flint-40b-free": {
-        "contextWindow": 262144,
-        "maxTokens": 65536,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false
-      },
-      "glm-5.3-flash-free": {
-        "contextWindow": 200000,
-        "maxTokens": 32000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "iceman-free": {
-        "contextWindow": 262144,
-        "maxTokens": 131072,
-        "thinking": true
-      },
-      "inkling-2-small-free": {
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "max"
-        ],
-        "imageInput": true
-      },
-      "longcat-2.5-free": {
-        "contextWindow": 1000000,
-        "maxTokens": 262144,
-        "thinking": true,
-        "imageInput": true
-      },
-      "mimo-v2.6-flash-free": {
-        "contextWindow": 200000,
-        "maxTokens": 32000,
-        "thinking": true,
-        "imageInput": true
-      },
-      "minimax-m3.1-flash-free": {
-        "contextWindow": 1000000,
-        "maxTokens": 512000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "nemotron-3.5-lightning-free": {
-        "contextWindow": 262144,
-        "maxTokens": 262144,
-        "thinking": true
-      },
-      "nemotron-3.5-super-vl-free": {
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ],
-        "imageInput": true
+  "opencode-free": [
+    {
+      "protocol": "openai",
+      "baseUri": "https://opencode.ai/inference/openai/v1/",
+      "replayReasoningContent": true,
+      "tokenLimit": "max_tokens",
+      "models": {
+        "big-pickle": {
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "thinking": true
+        },
+        "deepseek-v4.1-flash-free": {
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true
+        },
+        "flint-40b-free": {
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false
+        },
+        "iceman-free": {
+          "contextWindow": 262144,
+          "maxTokens": 131072,
+          "thinking": true
+        },
+        "mimo-v2.6-flash-free": {
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "thinking": true,
+          "imageInput": true
+        },
+        "nemotron-3.5-lightning-free": {
+          "contextWindow": 262144,
+          "maxTokens": 262144,
+          "thinking": true
+        },
+        "nemotron-3.5-super-vl-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "imageInput": true
+        }
+      }
+    },
+    {
+      "protocol": "responses",
+      "baseUri": "https://opencode.ai/inference/openai/v1/",
+      "models": {
+        "subq-savant-1.4-free": {
+          "contextWindow": 4194304,
+          "maxTokens": 4194304,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true,
+          "fileInput": true
+        },
+        "tinsel-alpha-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 524288,
+          "thinking": true,
+          "thinkingEfforts": [
+            "max"
+          ],
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true,
+          "fileInput": true
+        }
       }
     }
-  }
+  ]
 }

@@ -2,7 +2,7 @@
   "opencode-zen": [
     {
       "protocol": "responses",
-      "baseUri": "https://opencode.ai/zen/v1/",
+      "baseUri": "https://opencode.ai/inference/openai/v1/",
       "models": {
         "gpt-5": {
           "contextWindow": 400000,
@@ -517,12 +517,36 @@
           "imageInput": true,
           "videoInput": true,
           "textTools": true
+        },
+        "subq-savant-1.4-free": {
+          "contextWindow": 4194304,
+          "maxTokens": 4194304,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true,
+          "fileInput": true
+        },
+        "tinsel-alpha-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 524288,
+          "thinking": true,
+          "thinkingEfforts": [
+            "max"
+          ],
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true,
+          "fileInput": true
         }
       }
     },
     {
       "protocol": "anthropic",
-      "baseUri": "https://opencode.ai/zen/v1/",
+      "baseUri": "https://opencode.ai/inference/anthropic/v1/",
       "models": {
         "claude-fable-5": {
           "contextWindow": 1000000,
@@ -864,23 +888,10 @@
     },
     {
       "protocol": "openai",
-      "baseUri": "https://opencode.ai/zen/v1/",
+      "baseUri": "https://opencode.ai/inference/openai/v1/",
       "replayReasoningContent": true,
       "tokenLimit": "max_tokens",
       "models": {
-        "beam-free": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "thinkingCanDisable": false
-        },
         "big-pickle": {
           "contextWindow": 200000,
           "maxTokens": 32000,
@@ -957,13 +968,6 @@
           "contextWindow": 262144,
           "maxTokens": 131072,
           "thinking": true
-        },
-        "kimi-k2.7-code": {
-          "contextWindow": 262144,
-          "maxTokens": 262144,
-          "thinking": true,
-          "thinkingCanDisable": false,
-          "imageInput": true
         },
         "kimi-k3": {
           "contextWindow": 1048576,

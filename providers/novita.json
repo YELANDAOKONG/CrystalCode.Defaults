@@ -51,17 +51,25 @@
         "imageInput": true,
         "videoInput": true
       },
-      "tencent/hy4-preview": {
-        "contextWindow": 1000000,
-        "maxTokens": 64000,
-        "thinking": true
-      },
       "xiaomimimo/mimo-v2.6-pro": {
         "contextWindow": 1048576,
         "maxTokens": 131072,
         "thinking": true,
         "imageInput": true,
         "audioInput": true,
+        "videoInput": true
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "contextWindow": 1048576,
+        "maxTokens": 393216,
+        "thinking": true,
+        "imageInput": true
+      },
+      "stepfun/step-5-preview": {
+        "contextWindow": 1000000,
+        "maxTokens": 64000,
+        "thinking": true,
+        "imageInput": true,
         "videoInput": true
       }
     }

@@ -110,18 +110,9 @@
         ],
         "imageInput": true
       },
-      "minimax-m2.7": {
-        "contextWindow": 196608,
-        "thinking": true,
-        "thinkingCanDisable": false
-      },
       "minimax-m3": {
         "contextWindow": 512000,
         "thinking": true,
-        "imageInput": true
-      },
-      "mistral-large-3:675b": {
-        "contextWindow": 262144,
         "imageInput": true
       },
       "mistral-large-4": {
@@ -139,10 +130,6 @@
           "max"
         ],
         "imageInput": true
-      },
-      "nemotron-3-nano:30b": {
-        "contextWindow": 262144,
-        "thinking": true
       },
       "nemotron-3-super": {
         "contextWindow": 262144,

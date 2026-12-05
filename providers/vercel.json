@@ -1,218 +1,351 @@
 {
-  "vercel": {
-    "protocol": "openai",
-    "baseUri": "https://ai-gateway.vercel.sh/v1/",
-    "apiKeyEnvironment": "AI_GATEWAY_API_KEY",
-    "replayReasoningContent": true,
-    "tokenLimit": "max_tokens",
-    "models": {
-      "openai/gpt-6.1-sol": {
-        "contextWindow": 1050000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "openai/gpt-6.2-astra": {
-        "contextWindow": 1050000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "openai/gpt-6.2-sol": {
-        "contextWindow": 1050000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "anthropic/claude-fable-5.2": {
-        "contextWindow": 1000000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "anthropic/claude-sonnet-5.5": {
-        "contextWindow": 1000000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "google/gemini-4-carbon": {
-        "contextWindow": 1000000,
-        "maxTokens": 1000000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "google/gemini-4-argon": {
-        "contextWindow": 1000000,
-        "maxTokens": 1000000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "google/gemini-4-hydrogen": {
-        "contextWindow": 1000000,
-        "maxTokens": 1000000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "google/gemini-3.8-flash": {
-        "contextWindow": 1000000,
-        "maxTokens": 65535,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "deepseek/deepseek-v4.1-flash": {
-        "contextWindow": 1048576,
-        "maxTokens": 32768,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "imageInput": true
-      },
-      "moonshotai/kimi-k3.1-pro": {
-        "contextWindow": 1048576,
-        "maxTokens": 1048576,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "moonshotai/kimi-k3.1-pro-highspeed": {
-        "contextWindow": 1048576,
-        "maxTokens": 1048576,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true
-      },
-      "moonshotai/kimi-k3": {
-        "contextWindow": 1000000,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "alibaba/qwen3.8-max": {
-        "contextWindow": 262144,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "xhigh"
-        ],
-        "imageInput": true
-      },
-      "google/gemini-4-neon": {
-        "contextWindow": 1000000,
-        "maxTokens": 1000000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "videoInput": true
-      },
-      "alibaba/qwen4-max": {
-        "contextWindow": 1000000,
-        "maxTokens": 384000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "xhigh"
-        ],
-        "imageInput": true
+  "vercel": [
+    {
+      "protocol": "responses",
+      "baseUri": "https://ai-gateway.vercel.sh/v1/",
+      "apiKeyEnvironment": "AI_GATEWAY_API_KEY",
+      "models": {
+        "openai/gpt-6.1-sol": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "openai/gpt-6.2-astra": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "openai/gpt-6.2-sol": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "openai/gpt-6.1-terra": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "imageInput": true,
+          "fileInput": true
+        },
+        "openai/gpt-6-luna": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "imageInput": true,
+          "fileInput": true
+        },
+        "openai/gpt-6.2-astra-fast": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true
+        },
+        "openai/gpt-6.2-sol-fast": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true
+        }
+      }
+    },
+    {
+      "protocol": "openai",
+      "baseUri": "https://ai-gateway.vercel.sh/v1/",
+      "apiKeyEnvironment": "AI_GATEWAY_API_KEY",
+      "replayReasoningContent": true,
+      "tokenLimit": "max_tokens",
+      "models": {
+        "anthropic/claude-fable-5.2": {
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "anthropic/claude-sonnet-5.5": {
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "google/gemini-4-carbon": {
+          "contextWindow": 1000000,
+          "maxTokens": 1000000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "google/gemini-4-argon": {
+          "contextWindow": 1000000,
+          "maxTokens": 1000000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "google/gemini-4-hydrogen": {
+          "contextWindow": 1000000,
+          "maxTokens": 1000000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "google/gemini-3.8-flash": {
+          "contextWindow": 1000000,
+          "maxTokens": 65535,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true
+        },
+        "moonshotai/kimi-k3.1-pro": {
+          "contextWindow": 1048576,
+          "maxTokens": 1048576,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "moonshotai/kimi-k3.1-pro-highspeed": {
+          "contextWindow": 1048576,
+          "maxTokens": 1048576,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "moonshotai/kimi-k3": {
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "alibaba/qwen3.8-max": {
+          "contextWindow": 262144,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "imageInput": true
+        },
+        "google/gemini-4-neon": {
+          "contextWindow": 1000000,
+          "maxTokens": 1000000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "alibaba/qwen4-max": {
+          "contextWindow": 1000000,
+          "maxTokens": 384000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "imageInput": true
+        },
+        "minimax/minimax-m4": {
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "zai/glm-5.4": {
+          "contextWindow": 1048576,
+          "maxTokens": 262144,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "stepfun/step-5": {
+          "contextWindow": 1000000,
+          "maxTokens": 64000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "alibaba/qwen4-35b-a3b": {
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "xhigh"
+          ],
+          "imageInput": true,
+          "videoInput": true
+        },
+        "amazon/ergo-1.0": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false
+        }
       }
     }
-  }
+  ]
 }

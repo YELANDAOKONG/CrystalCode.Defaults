@@ -63,33 +63,33 @@ Provider definitions are read at startup. Restart the app after the file changes
 | Provider | Protocols | Base URI |
 | :--- | :--- | :--- |
 | `deepseek` | `deepseek` | `https://api.deepseek.com/` |
-| `openai` | `openai` | `https://api.openai.com/v1/` |
+| `openai` | `responses` | `https://api.openai.com/v1/` |
 | `anthropic` | `anthropic` | `https://api.anthropic.com/v1/` |
 | `gemini` | `gemini` | `https://generativelanguage.googleapis.com/v1beta/` |
 | `moonshot` | `openai` | `https://api.moonshot.cn/v1/` |
 | `siliconflow` | `openai` | `https://api.siliconflow.cn/v1/` |
 | `bigmodel` | `openai` | `https://open.bigmodel.cn/api/paas/v4/` |
-| `openrouter` | `openai` | `https://openrouter.ai/api/v1/` |
+| `openrouter` | `openai`, `responses` | `https://openrouter.ai/api/v1/` |
 | `requesty` | `openai` | `https://router.requesty.ai/v1/` |
-| `opencode-zen` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/zen/v1/` |
-| `opencode-go` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/zen/go/v1/` |
-| `commandcode` | `openai`, `anthropic` | `https://api.commandcode.ai/provider/v1/` |
+| `opencode-zen` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/inference/openai/v1/`, `https://opencode.ai/inference/anthropic/v1/`, `https://opencode.ai/zen/v1/` |
+| `opencode-go` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/inference/go/openai/v1/`, `https://opencode.ai/inference/go/anthropic/v1/`, `https://opencode.ai/zen/go/v1/` |
+| `commandcode` | `openai`, `responses`, `anthropic` | `https://api.commandcode.ai/provider/v1/` |
 | `bigmodel-intl` | `openai` | `https://api.z.ai/api/paas/v4/` |
 | `moonshot-intl` | `openai` | `https://api.moonshot.ai/v1/` |
-| `opencode-free` | `openai` | `https://opencode.ai/zen/v1/` |
+| `opencode-free` | `openai`, `responses` | `https://opencode.ai/inference/openai/v1/` |
 | `openrouter-free` | `openai` | `https://openrouter.ai/api/v1/` |
 | `siliconflow-intl` | `openai` | `https://api.siliconflow.com/v1/` |
 | `meta` | `openai` | `https://api.meta.ai/v1/` |
 | `mistral` | `openai` | `https://api.mistral.ai/v1/` |
 | `ollama-cloud` | `openai` | `https://ollama.com/v1/` |
-| `stepfun` | `openai` | `https://api.stepfun.com/v1/` |
-| `stepfun-intl` | `openai` | `https://api.stepfun.ai/v1/` |
+| `stepfun` | `openai`, `responses` | `https://api.stepfun.com/v1/` |
+| `stepfun-intl` | `openai`, `responses` | `https://api.stepfun.ai/v1/` |
 | `together` | `openai` | `https://api.together.ai/v1/` |
 | `xai` | `openai` | `https://api.x.ai/v1/` |
 | `cerebras` | `openai` | `https://api.cerebras.ai/v1/` |
 | `deepinfra` | `openai` | `https://api.deepinfra.com/v1/openai/` |
 | `fireworks` | `openai` | `https://api.fireworks.ai/inference/v1/` |
-| `groq` | `openai` | `https://api.groq.com/openai/v1/` |
+| `groq` | `responses`, `openai` | `https://api.groq.com/openai/v1/` |
 | `huggingface` | `openai` | `https://router.huggingface.co/v1/` |
 | `minimax` | `openai` | `https://api.minimaxi.com/v1/` |
 | `minimax-intl` | `openai` | `https://api.minimax.io/v1/` |
@@ -101,19 +101,19 @@ Provider definitions are read at startup. Restart the app after the file changes
 | `qwen-intl` | `openai` | `https://maas.qwencloudapi.com/compatible-mode/v1/` |
 | `sambanova` | `openai` | `https://api.sambanova.ai/v1/` |
 | `tencent` | `openai` | `https://tokenhub.tencentcloudmaas.com/v1/` |
-| `vercel` | `openai` | `https://ai-gateway.vercel.sh/v1/` |
+| `vercel` | `responses`, `openai` | `https://ai-gateway.vercel.sh/v1/` |
 | `volcengine` | `openai` | `https://ark.cn-beijing.volces.com/api/v3/` |
 | `xiaomi` | `openai` | `https://api.xiaomimimo.com/v1/` |
 | `inception` | `openai` | `https://api.inceptionlabs.ai/v1/` |
 | `chatgpt` | `responses` | `https://api.openai.com/v1/` |
 
-A provider name can map to an array of entries when one service exposes several protocols or endpoints; `opencode-zen`, `opencode-go`, and `commandcode` use this form, and each model is routed to the protocol that owns it. `moonshot-intl`, `siliconflow-intl`, `bigmodel-intl`, `qwen-intl`, and `minimax-intl` are separate accounts from the domestic entries, so they do not reuse those API keys. `openrouter-free` and `opencode-free` still need an API key; the models themselves are the no-charge routes.
+A provider name can map to an array of entries when one service exposes several protocols or endpoints. Crystal Code selects the endpoint and protocol associated with the chosen model. `moonshot-intl`, `siliconflow-intl`, `bigmodel-intl`, `qwen-intl`, and `minimax-intl` are separate accounts from the domestic entries, so they do not reuse those API keys. `openrouter-free` and `opencode-free` still need an API key; the models themselves are the no-charge routes.
 
 `qwen` is Alibaba Cloud Model Studio in China and `qwen-intl` is QwenCloud; both also expose third-party DeepSeek, GLM, and Kimi models on the same key, and `qwen` adds MiniMax. Those entries use the hosted model ids, which can differ from the first-party ids. `minimax` and `minimax-intl` use the China and international hosts. `volcengine` is ByteDance's Ark platform (Doubao), `qianfan` is Baidu's ERNIE platform, `tencent` is Tencent Cloud TokenHub (Hy), and `xiaomi` is the MiMo open platform. `tencent` defaults to the Guangzhou endpoint; use `https://tokenhub-intl.tencentcloudmaas.com/v1/` for Singapore or `https://tokenhub-us.tencentcloudmaas.com/v1/` for Silicon Valley. `huggingface` routes through Inference Providers, `nvidia` through the hosted NIM API, and `vercel` through AI Gateway.
 
 Some large services are intentionally absent. Cohere's compatibility API rejects the `stream_options` field Crystal Code sends while streaming; Perplexity retired its Chat Completions surface in favor of the Agent API; GitHub Models was retired on 30 July 2026; Azure OpenAI, Amazon Bedrock, and Google Vertex AI need per-account or per-region base URIs; Cloudflare Workers AI embeds the account id in the URI. Other providers not covered in this pass include iFlytek Spark, ModelScope, Meituan LongCat, Hyperbolic, Featherless, Nscale, OVHcloud, Scaleway, Baseten, Modal, Replicate, Upstage, Sarvam, and Naver.
 
-`openai` means OpenAI-compatible Chat Completions and `responses` is the OpenAI Responses API. `deepseek`, `anthropic`, `gemini`, and `ollama` are native protocols.
+The `openai` protocol sends Chat Completions requests. The `responses` protocol sends OpenAI Responses requests. The `openai` and `chatgpt` providers use `responses`, as do the OpenAI model routes in `openrouter`, `commandcode`, `groq`, and `vercel`. StepFun routes Step 5, Step 5 Preview, and Step 3.7 Flash through `responses`. `deepseek`, `anthropic`, `gemini`, and `ollama` are native protocols.
 
 `chatgpt` uses Sign in with ChatGPT to draw from an eligible account's plan. Its models and context budgets were checked against the plan-usage model endpoint. Model availability depends on the signed-in account. The catalog enables `responses.systemAsDeveloper` for these models so supported models can reuse the system prompt as part of the cached prefix. Use `/tier priority` to request priority processing. In a plan-usage test, OpenAI accepted `priority` for all eight models and reported `default` as the actual tier. [OpenAI model discovery and inference](https://developers.openai.com/siwc/token-sharing-open-source/models-and-inference)
 

@@ -2,7 +2,7 @@
   "opencode-go": [
     {
       "protocol": "responses",
-      "baseUri": "https://opencode.ai/zen/go/v1/",
+      "baseUri": "https://opencode.ai/inference/go/openai/v1/",
       "models": {
         "gpt-5.6-luna": {
           "contextWindow": 1050000,
@@ -88,7 +88,7 @@
     },
     {
       "protocol": "anthropic",
-      "baseUri": "https://opencode.ai/zen/go/v1/",
+      "baseUri": "https://opencode.ai/inference/go/anthropic/v1/",
       "models": {
         "claude-haiku-5-5": {
           "contextWindow": 1000000,
@@ -177,23 +177,10 @@
     },
     {
       "protocol": "openai",
-      "baseUri": "https://opencode.ai/zen/go/v1/",
+      "baseUri": "https://opencode.ai/inference/go/openai/v1/",
       "replayReasoningContent": true,
       "tokenLimit": "max_tokens",
       "models": {
-        "beam-free": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "thinkingCanDisable": false
-        },
         "deepseek-v4-pro": {
           "contextWindow": 1000000,
           "maxTokens": 384000,
@@ -268,13 +255,6 @@
           "maxTokens": 131072,
           "thinking": true
         },
-        "kimi-k2.7-code": {
-          "contextWindow": 262144,
-          "maxTokens": 262144,
-          "thinking": true,
-          "thinkingCanDisable": false,
-          "imageInput": true
-        },
         "kimi-k3.1-pro": {
           "contextWindow": 1048576,
           "maxTokens": 131072,
@@ -324,27 +304,20 @@
           "imageInput": true,
           "videoInput": true
         },
-        "step-5-preview": {
+        "longcat-2.5": {
           "contextWindow": 1000000,
-          "maxTokens": 65536,
+          "maxTokens": 262144,
           "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "videoInput": true
+          "imageInput": true
         },
-        "hungerg-free": {
+        "step-5": {
           "contextWindow": 1000000,
           "maxTokens": 65536,
           "thinking": true,
           "imageInput": true,
           "videoInput": true
         },
-        "hy4-flash-free": {
+        "hy4-flash": {
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "thinking": true,
@@ -353,10 +326,41 @@
           ],
           "imageInput": true
         },
-        "longcat-2.5": {
+        "beam-contributor": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "glm-5.4": {
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true,
+          "fileInput": true
+        },
+        "minimax-m4": {
           "contextWindow": 1000000,
           "maxTokens": 262144,
           "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
           "imageInput": true
         }
       }
