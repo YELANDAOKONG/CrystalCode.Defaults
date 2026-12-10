@@ -56,66 +56,6 @@
           "fast"
         ]
       },
-      "gpt-5": {
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ],
-        "speeds": [
-          "fast"
-        ]
-      },
-      "gpt-5-mini": {
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ],
-        "speeds": [
-          "fast"
-        ]
-      },
-      "gpt-5-nano": {
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ]
-      },
       "gpt-5.1": {
         "contextWindow": 400000,
         "maxTokens": 128000,
@@ -577,26 +517,6 @@
         "speeds": [
           "fast",
           "ultrafast"
-        ]
-      },
-      "o3": {
-        "contextWindow": 200000,
-        "maxTokens": 100000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ],
-        "speeds": [
-          "fast"
         ]
       }
     }

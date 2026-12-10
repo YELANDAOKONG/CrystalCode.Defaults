@@ -541,6 +541,24 @@
           "audioInput": true,
           "videoInput": true,
           "fileInput": true
+        },
+        "muse-ember-1.1-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 270000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true,
+          "fileInput": true,
+          "textTools": true
         }
       }
     },

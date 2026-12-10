@@ -10,15 +10,6 @@
     "replayReasoningContent": true,
     "tokenLimit": "max_tokens",
     "models": {
-      "baidu/ernie-5.5-flash-preview:free": {
-        "contextWindow": 1024000,
-        "maxTokens": 921600,
-        "thinking": true,
-        "thinkingEfforts": [
-          "high"
-        ],
-        "thinkingCanDisable": false
-      },
       "google/gemma-4-26b-a4b-it:free": {
         "contextWindow": 262144,
         "maxTokens": 32768,
@@ -73,20 +64,6 @@
         "thinking": true,
         "imageInput": true
       },
-      "particle-ai/particle-1:free": {
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "imageInput": true
-      },
       "recursive/flint-v1.1:free": {
         "contextWindow": 262144,
         "maxTokens": 235929,
@@ -102,6 +79,24 @@
       "scaledown/toolcall:free": {
         "contextWindow": 1000000,
         "maxTokens": 900000
+      },
+      "meta/muse-ember-1.1:free": {
+        "contextWindow": 1048576,
+        "maxTokens": 524288,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "audioInput": true,
+        "videoInput": true,
+        "fileInput": true
       }
     }
   }

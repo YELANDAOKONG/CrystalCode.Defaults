@@ -83,66 +83,6 @@
           "fast"
         ]
       },
-      "gpt-5": {
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ],
-        "speeds": [
-          "fast"
-        ]
-      },
-      "gpt-5-mini": {
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ],
-        "speeds": [
-          "fast"
-        ]
-      },
-      "gpt-5-nano": {
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ]
-      },
       "gpt-5.1": {
         "contextWindow": 400000,
         "maxTokens": 128000,
@@ -605,26 +545,6 @@
           "fast",
           "ultrafast"
         ]
-      },
-      "o3": {
-        "contextWindow": 200000,
-        "maxTokens": 100000,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "serviceTiers": [
-          "auto",
-          "default",
-          "flex"
-        ],
-        "speeds": [
-          "fast"
-        ]
       }
     }
   },
@@ -910,25 +830,6 @@
           "medium",
           "high",
           "xhigh"
-        ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "audioInput": true,
-        "videoInput": true,
-        "serviceTiers": [
-          "standard",
-          "flex",
-          "priority"
-        ]
-      },
-      "gemini-4-argon": {
-        "contextWindow": 1048576,
-        "maxTokens": 65536,
-        "thinking": true,
-        "thinkingEfforts": [
-          "low",
-          "medium",
-          "high"
         ],
         "thinkingCanDisable": false,
         "imageInput": true,
@@ -1738,11 +1639,6 @@
           "contextWindow": 128000,
           "maxTokens": 5120
         },
-        "amazon/nova-premier-v1": {
-          "contextWindow": 1000000,
-          "maxTokens": 32000,
-          "imageInput": true
-        },
         "amazon/nova-pro-v1": {
           "contextWindow": 300000,
           "maxTokens": 5120,
@@ -1950,15 +1846,6 @@
           "thinkingCanDisable": false,
           "imageInput": true,
           "fileInput": true
-        },
-        "baidu/ernie-5.5-flash-preview:free": {
-          "contextWindow": 1024000,
-          "maxTokens": 921600,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high"
-          ],
-          "thinkingCanDisable": false
         },
         "baidu/ernie-light-dt-1.0-intl": {
           "contextWindow": 1024000,
@@ -2316,12 +2203,6 @@
           "maxTokens": 32768,
           "thinking": true
         },
-        "inclusionai/ling-3.0-flash-vl": {
-          "contextWindow": 131072,
-          "maxTokens": 32768,
-          "thinking": true,
-          "imageInput": true
-        },
         "inclusionai/ling-3.1-flash": {
           "contextWindow": 262144,
           "maxTokens": 235929,
@@ -2461,10 +2342,6 @@
           "thinkingCanDisable": false,
           "imageInput": true
         },
-        "microsoft/phi-4": {
-          "contextWindow": 16384,
-          "maxTokens": 14745
-        },
         "minimax/minimax-m2.5": {
           "contextWindow": 204800,
           "maxTokens": 131072,
@@ -2483,14 +2360,6 @@
           "thinking": true,
           "imageInput": true
         },
-        "mistralai/codestral-2508": {
-          "contextWindow": 256000,
-          "maxTokens": 204800
-        },
-        "mistralai/devstral-2512": {
-          "contextWindow": 262144,
-          "maxTokens": 209715
-        },
         "mistralai/ministral-14b-2512": {
           "contextWindow": 262144,
           "maxTokens": 209715,
@@ -2505,14 +2374,6 @@
           "contextWindow": 262144,
           "maxTokens": 209715,
           "imageInput": true
-        },
-        "mistralai/mistral-large": {
-          "contextWindow": 128000,
-          "maxTokens": 102400
-        },
-        "mistralai/mistral-large-2407": {
-          "contextWindow": 131072,
-          "maxTokens": 104857
         },
         "mistralai/mistral-large-2512": {
           "contextWindow": 262144,
@@ -2541,10 +2402,6 @@
           "contextWindow": 131072,
           "maxTokens": 16384
         },
-        "mistralai/mistral-saba": {
-          "contextWindow": 32768,
-          "maxTokens": 26214
-        },
         "mistralai/mistral-small-24b-instruct-2501": {
           "contextWindow": 32768,
           "maxTokens": 16384
@@ -2567,10 +2424,6 @@
           "contextWindow": 256000,
           "maxTokens": 16384,
           "imageInput": true
-        },
-        "mistralai/mixtral-8x22b-instruct": {
-          "contextWindow": 65536,
-          "maxTokens": 52428
         },
         "mistralai/voxtral-small-24b-2507": {
           "contextWindow": 32768,
@@ -3020,15 +2873,6 @@
           ],
           "imageInput": true
         },
-        "tencent/hy4-preview": {
-          "contextWindow": 1048576,
-          "maxTokens": 64000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "high"
-          ]
-        },
         "thinkingmachines/inkling": {
           "contextWindow": 524288,
           "maxTokens": 471859,
@@ -3172,21 +3016,10 @@
           "thinking": true,
           "imageInput": true
         },
-        "z-ai/glm-4.5": {
-          "contextWindow": 131072,
-          "maxTokens": 98304,
-          "thinking": true
-        },
         "z-ai/glm-4.5-air": {
           "contextWindow": 131072,
           "maxTokens": 98304,
           "thinking": true
-        },
-        "z-ai/glm-4.5v": {
-          "contextWindow": 65536,
-          "maxTokens": 16384,
-          "thinking": true,
-          "imageInput": true
         },
         "z-ai/glm-4.6": {
           "contextWindow": 204800,
@@ -3492,20 +3325,6 @@
           ],
           "imageInput": true
         },
-        "particle-ai/particle-1:free": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "imageInput": true
-        },
         "perceptron/perceptron-mk1": {
           "contextWindow": 32768,
           "maxTokens": 8192,
@@ -3765,19 +3584,6 @@
           "maxTokens": 131072,
           "thinking": true,
           "thinkingCanDisable": false
-        },
-        "stealth/tinsel-alpha": {
-          "contextWindow": 1048576,
-          "maxTokens": 943718,
-          "thinking": true,
-          "thinkingEfforts": [
-            "max"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "audioInput": true,
-          "videoInput": true,
-          "fileInput": true
         }
       }
     },
@@ -3790,18 +3596,6 @@
         "X-OpenRouter-Categories": "cli-agent,ide-extension,personal-agent"
       },
       "models": {
-        "openai/gpt-3.5-turbo-0613": {
-          "contextWindow": 4095,
-          "maxTokens": 3685
-        },
-        "openai/gpt-3.5-turbo-16k": {
-          "contextWindow": 16385,
-          "maxTokens": 4096
-        },
-        "openai/gpt-4": {
-          "contextWindow": 8191,
-          "maxTokens": 4096
-        },
         "openai/gpt-4.1": {
           "contextWindow": 1047576,
           "maxTokens": 32768,
@@ -3853,59 +3647,6 @@
         "openai/gpt-4o-mini-2024-07-18": {
           "contextWindow": 128000,
           "maxTokens": 16384,
-          "imageInput": true,
-          "fileInput": true
-        },
-        "openai/gpt-5": {
-          "contextWindow": 400000,
-          "maxTokens": 128000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high",
-            "medium",
-            "low",
-            "minimal"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "fileInput": true
-        },
-        "openai/gpt-5-mini": {
-          "contextWindow": 400000,
-          "maxTokens": 128000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high",
-            "medium",
-            "low",
-            "minimal"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "fileInput": true
-        },
-        "openai/gpt-5-nano": {
-          "contextWindow": 400000,
-          "maxTokens": 128000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high",
-            "medium",
-            "low",
-            "minimal"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "fileInput": true
-        },
-        "openai/gpt-5-pro": {
-          "contextWindow": 400000,
-          "maxTokens": 128000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high"
-          ],
-          "thinkingCanDisable": false,
           "imageInput": true,
           "fileInput": true
         },
@@ -4388,22 +4129,6 @@
           "thinking": true,
           "thinkingCanDisable": false
         },
-        "openai/o3": {
-          "contextWindow": 200000,
-          "maxTokens": 100000,
-          "thinking": true,
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "fileInput": true
-        },
-        "openai/o3-pro": {
-          "contextWindow": 200000,
-          "maxTokens": 100000,
-          "thinking": true,
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "fileInput": true
-        },
         "openai/gpt-6.1-terra": {
           "contextWindow": 1050000,
           "maxTokens": 128000,
@@ -4431,6 +4156,24 @@
           ],
           "thinkingCanDisable": false,
           "imageInput": true,
+          "fileInput": true
+        },
+        "meta/muse-ember-1.1:free": {
+          "contextWindow": 1048576,
+          "maxTokens": 524288,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true,
           "fileInput": true
         }
       }
@@ -6264,6 +6007,24 @@
           "audioInput": true,
           "videoInput": true,
           "fileInput": true
+        },
+        "muse-ember-1.1-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 270000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true,
+          "fileInput": true,
+          "textTools": true
         }
       }
     },
@@ -8372,6 +8133,24 @@
           "audioInput": true,
           "videoInput": true,
           "fileInput": true
+        },
+        "muse-ember-1.1-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 270000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true,
+          "fileInput": true,
+          "textTools": true
         }
       }
     }
@@ -8387,15 +8166,6 @@
     "replayReasoningContent": true,
     "tokenLimit": "max_tokens",
     "models": {
-      "baidu/ernie-5.5-flash-preview:free": {
-        "contextWindow": 1024000,
-        "maxTokens": 921600,
-        "thinking": true,
-        "thinkingEfforts": [
-          "high"
-        ],
-        "thinkingCanDisable": false
-      },
       "google/gemma-4-26b-a4b-it:free": {
         "contextWindow": 262144,
         "maxTokens": 32768,
@@ -8450,20 +8220,6 @@
         "thinking": true,
         "imageInput": true
       },
-      "particle-ai/particle-1:free": {
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ],
-        "imageInput": true
-      },
       "recursive/flint-v1.1:free": {
         "contextWindow": 262144,
         "maxTokens": 235929,
@@ -8479,6 +8235,24 @@
       "scaledown/toolcall:free": {
         "contextWindow": 1000000,
         "maxTokens": 900000
+      },
+      "meta/muse-ember-1.1:free": {
+        "contextWindow": 1048576,
+        "maxTokens": 524288,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "audioInput": true,
+        "videoInput": true,
+        "fileInput": true
       }
     }
   },
@@ -8794,6 +8568,24 @@
         "imageInput": true,
         "audioInput": true,
         "videoInput": true
+      },
+      "muse-ember-1.1": {
+        "contextWindow": 1048576,
+        "maxTokens": 524288,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "audioInput": true,
+        "videoInput": true,
+        "fileInput": true
       },
       "muse-spark-1.1": {
         "contextWindow": 1048576,
