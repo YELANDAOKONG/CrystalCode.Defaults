@@ -91,6 +91,17 @@
           "default",
           "priority"
         ]
+      },
+      "grok-4.20-multi-agent-0309": {
+        "contextWindow": 1000000,
+        "maxTokens": 30000,
+        "thinking": true,
+        "imageInput": true,
+        "fileInput": true,
+        "serviceTiers": [
+          "default",
+          "priority"
+        ]
       }
     }
   }
