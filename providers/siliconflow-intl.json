@@ -229,11 +229,7 @@
       },
       "tencent/Hy4-preview": {
         "contextWindow": 1048576,
-        "maxTokens": 65536,
-        "thinking": true,
-        "thinkingEfforts": [
-          "high"
-        ]
+        "maxTokens": 262144
       },
       "zai-org/GLM-4.5-Air": {
         "contextWindow": 131000,
