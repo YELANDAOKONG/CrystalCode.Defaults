@@ -32,6 +32,15 @@
           "responses": {
             "includeEncryptedReasoning": false
           }
+        },
+        "openai/gpt-oss-safeguard-20b": {
+          "contextWindow": 131072,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingCanDisable": false,
+          "responses": {
+            "includeEncryptedReasoning": false
+          }
         }
       }
     },
@@ -51,6 +60,14 @@
             "high"
           ],
           "imageInput": true
+        },
+        "llama-3.1-8b-instant": {
+          "contextWindow": 131072,
+          "maxTokens": 131072
+        },
+        "llama-3.3-70b-versatile": {
+          "contextWindow": 131072,
+          "maxTokens": 32768
         }
       }
     }
