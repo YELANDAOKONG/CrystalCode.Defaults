@@ -14,18 +14,6 @@
         ],
         "imageInput": true
       },
-      "mistral-medium-3-5": {
-        "contextWindow": 262144,
-        "thinking": true,
-        "thinkingEfforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ],
-        "imageInput": true
-      },
       "mistral-small-latest": {
         "contextWindow": 262144,
         "thinking": true,
@@ -107,13 +95,6 @@
       },
       "mistral-large-latest": {
         "contextWindow": 1048576,
-        "maxTokens": 262144,
-        "thinking": true,
-        "imageInput": true,
-        "fileInput": true
-      },
-      "mistral-medium-latest": {
-        "contextWindow": 262144,
         "maxTokens": 262144,
         "thinking": true,
         "imageInput": true,
