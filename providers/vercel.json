@@ -47,6 +47,21 @@
           "thinkingCanDisable": false,
           "imageInput": true
         },
+        "openai/gpt-6.3-astra": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true
+        },
         "openai/gpt-6.1-terra": {
           "contextWindow": 1050000,
           "maxTokens": 128000,
@@ -91,6 +106,21 @@
           "fileInput": true
         },
         "openai/gpt-6.2-sol-fast": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true
+        },
+        "openai/gpt-6.3-astra-fast": {
           "contextWindow": 1050000,
           "maxTokens": 128000,
           "thinking": true,

@@ -7,7 +7,14 @@
     "models": {
       "qwen4-max": {
         "contextWindow": 1000000,
-        "maxTokens": 131072,
+        "maxTokens": 262144,
+        "thinking": true,
+        "imageInput": true,
+        "videoInput": true
+      },
+      "qwen4-35b-a3b": {
+        "contextWindow": 1000000,
+        "maxTokens": 262144,
         "thinking": true,
         "imageInput": true,
         "videoInput": true

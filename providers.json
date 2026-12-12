@@ -545,6 +545,31 @@
           "fast",
           "ultrafast"
         ]
+      },
+      "gpt-6.3-astra": {
+        "contextWindow": 1050000,
+        "contextWindows": [
+          272000,
+          1050000
+        ],
+        "maxTokens": 128000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "serviceTiers": [
+          "auto",
+          "default"
+        ],
+        "speeds": [
+          "fast"
+        ]
       }
     }
   },
@@ -4095,6 +4120,24 @@
           "imageInput": true,
           "fileInput": true
         },
+        "openai/gpt-6.3-astra": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true,
+          "speeds": [
+            "fast"
+          ]
+        },
         "openai/gpt-chat-latest": {
           "contextWindow": 400000,
           "maxTokens": 128000,
@@ -4990,6 +5033,24 @@
         "thinkingCanDisable": false,
         "imageInput": true
       },
+      "openai/gpt-6.3-astra": {
+        "contextWindow": 1050000,
+        "contextWindows": [
+          272000,
+          1050000
+        ],
+        "maxTokens": 128000,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true
+      },
       "openai/gpt-6.2-sol": {
         "contextWindow": 1050000,
         "contextWindows": [
@@ -5830,6 +5891,25 @@
           "textTools": true
         },
         "gpt-6.2-astra": {
+          "contextWindow": 1050000,
+          "contextWindows": [
+            272000,
+            1050000
+          ],
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "textTools": true
+        },
+        "gpt-6.3-astra": {
           "contextWindow": 1050000,
           "contextWindows": [
             272000,
@@ -9753,7 +9833,14 @@
     "models": {
       "qwen4-max": {
         "contextWindow": 1000000,
-        "maxTokens": 131072,
+        "maxTokens": 262144,
+        "thinking": true,
+        "imageInput": true,
+        "videoInput": true
+      },
+      "qwen4-35b-a3b": {
+        "contextWindow": 1000000,
+        "maxTokens": 262144,
         "thinking": true,
         "imageInput": true,
         "videoInput": true
@@ -10016,7 +10103,14 @@
     "models": {
       "qwen4-max": {
         "contextWindow": 1000000,
-        "maxTokens": 131072,
+        "maxTokens": 262144,
+        "thinking": true,
+        "imageInput": true,
+        "videoInput": true
+      },
+      "qwen4-35b-a3b": {
+        "contextWindow": 1000000,
+        "maxTokens": 262144,
         "thinking": true,
         "imageInput": true,
         "videoInput": true
@@ -10352,6 +10446,21 @@
           "thinkingCanDisable": false,
           "imageInput": true
         },
+        "openai/gpt-6.3-astra": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true
+        },
         "openai/gpt-6.1-terra": {
           "contextWindow": 1050000,
           "maxTokens": 128000,
@@ -10396,6 +10505,21 @@
           "fileInput": true
         },
         "openai/gpt-6.2-sol-fast": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "fileInput": true
+        },
+        "openai/gpt-6.3-astra-fast": {
           "contextWindow": 1050000,
           "maxTokens": 128000,
           "thinking": true,
