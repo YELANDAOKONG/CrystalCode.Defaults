@@ -83,6 +83,34 @@
           ],
           "imageInput": true,
           "textTools": true
+        },
+        "muse-ember-1.1-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 270000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "imageInput": true,
+          "videoInput": true,
+          "fileInput": true
+        },
+        "subq-savant-1.4-free": {
+          "contextWindow": 4194304,
+          "maxTokens": 4194304,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true,
+          "fileInput": true
         }
       }
     },
@@ -224,15 +252,6 @@
           "thinkingCanDisable": false,
           "imageInput": true
         },
-        "hy3": {
-          "contextWindow": 256000,
-          "maxTokens": 128000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "high"
-          ]
-        },
         "hy4": {
           "contextWindow": 1048576,
           "maxTokens": 65536,
@@ -241,14 +260,6 @@
             "high"
           ],
           "imageInput": true
-        },
-        "hy4-preview": {
-          "contextWindow": 1024000,
-          "maxTokens": 64000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "high"
-          ]
         },
         "iceman-contributor-free": {
           "contextWindow": 262144,

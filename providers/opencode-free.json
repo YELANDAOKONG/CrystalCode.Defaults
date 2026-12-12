@@ -22,19 +22,6 @@
           ],
           "imageInput": true
         },
-        "flint-40b-free": {
-          "contextWindow": 262144,
-          "maxTokens": 65536,
-          "thinking": true,
-          "thinkingEfforts": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "thinkingCanDisable": false
-        },
         "iceman-free": {
           "contextWindow": 262144,
           "maxTokens": 131072,
@@ -63,6 +50,21 @@
             "xhigh"
           ],
           "imageInput": true
+        },
+        "flint-v1.1-free": {
+          "contextWindow": 262144,
+          "maxTokens": 262144,
+          "thinking": true
+        },
+        "hy4-flash-free": {
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "none",
+            "high"
+          ],
+          "imageInput": true
         }
       }
     },
@@ -80,18 +82,6 @@
             "max"
           ],
           "imageInput": true,
-          "fileInput": true
-        },
-        "tinsel-alpha-free": {
-          "contextWindow": 1048576,
-          "maxTokens": 524288,
-          "thinking": true,
-          "thinkingEfforts": [
-            "max"
-          ],
-          "imageInput": true,
-          "audioInput": true,
-          "videoInput": true,
           "fileInput": true
         },
         "muse-ember-1.1-free": {
