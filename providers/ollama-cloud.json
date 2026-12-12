@@ -138,6 +138,52 @@
       "nemotron-3-ultra": {
         "contextWindow": 262144,
         "thinking": true
+      },
+      "deepseek-v4.1-flash:1017": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "ergo": {
+        "contextWindow": 1048576,
+        "maxTokens": 131072,
+        "thinking": true
+      },
+      "glm-5.4": {
+        "contextWindow": 1048576,
+        "maxTokens": 131072,
+        "thinking": true,
+        "imageInput": true
+      },
+      "hy4": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "inkling-2-small": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "kimi-k3.1-pro": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "mimo-v2.6-flash": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "mimo-v2.6-pro": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "minimax-m3.1-flash": {
+        "contextWindow": 1000000,
+        "thinking": true,
+        "imageInput": true
       }
     }
   }
