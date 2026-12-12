@@ -559,6 +559,87 @@
         },
         "stepfun/Step-5": {
           "contextWindow": 1000000
+        },
+        "Qwen/Qwen3.8-Max-Prime": {
+          "contextWindow": 1000000
+        },
+        "Qwen/Qwen4-Max": {
+          "contextWindow": 1000000
+        },
+        "amazon/ergo-1.0": {
+          "contextWindow": 1048576
+        },
+        "deepseek/deepseek-v4.1-flash-ultrafast": {
+          "contextWindow": 1048576
+        },
+        "google/gemini-4-argon": {
+          "contextWindow": 1000000
+        },
+        "google/gemini-4-carbon": {
+          "contextWindow": 1000000
+        },
+        "google/gemini-4-neon": {
+          "contextWindow": 1000000
+        },
+        "inclusionai/ling-3.1-flash": {
+          "contextWindow": 262144
+        },
+        "inclusionai/ling-3.1-flash-1019": {
+          "contextWindow": 1000000
+        },
+        "meta/muse-ember": {
+          "contextWindow": 1048576
+        },
+        "meta/muse-ember-1.1": {
+          "contextWindow": 1048576
+        },
+        "meta/muse-ember-1.1:free": {
+          "contextWindow": 1048576
+        },
+        "meta/muse-spark-open": {
+          "contextWindow": 1048576
+        },
+        "meta/muse-wonder-1.0": {
+          "contextWindow": 1048576
+        },
+        "minimax/minimax-m3.1-flash": {
+          "contextWindow": 1000000
+        },
+        "moonshotai/Kimi-K3.1-Pro": {
+          "contextWindow": 1048576
+        },
+        "nvidia/nemotron-3.5-super-vl": {
+          "contextWindow": 262144
+        },
+        "ornith/ornith-1.5-122b": {
+          "contextWindow": 262144
+        },
+        "recursive/flint-v1.1:free": {
+          "contextWindow": 262144
+        },
+        "reflection/beam-contributor:free": {
+          "contextWindow": 1048576
+        },
+        "stealth/crux-alpha:free": {
+          "contextWindow": 1048576
+        },
+        "subquadratic/subq-savant-1.4": {
+          "contextWindow": 4194304
+        },
+        "subquadratic/subq-savant-1.4:free": {
+          "contextWindow": 4194304
+        },
+        "tencent/hy4": {
+          "contextWindow": 1024000
+        },
+        "tencent/hy4-flash": {
+          "contextWindow": 1024000
+        },
+        "thinkingmachines/inkling-2-mini": {
+          "contextWindow": 1048576
+        },
+        "thinkingmachines/inkling-2-small": {
+          "contextWindow": 1000000
         }
       }
     },
@@ -741,6 +822,9 @@
         },
         "gpt-6.2-sol": {
           "contextWindow": 1050000
+        },
+        "gpt-6.3-astra": {
+          "contextWindow": 1050000
         }
       }
     },
@@ -890,6 +974,9 @@
           ],
           "thinkingCanDisable": false,
           "imageInput": true
+        },
+        "claude-fable-5-2": {
+          "contextWindow": 1000000
         }
       }
     }
