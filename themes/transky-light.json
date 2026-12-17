@@ -1,0 +1,1041 @@
+{
+  "chrome": "#746B85",
+  "rule": "#C9BFD5",
+  "user": "#534D65",
+  "image": "#397C63",
+  "thinking": "#78678E",
+  "tool": "#52738D",
+  "ok": "#397C63",
+  "fail": "#B45170",
+  "work": "#527E9E",
+  "plan": "#956D38",
+  "custom": "#98649E",
+  "review": "#527E9E",
+  "selected": "bold #92658F",
+  "heading": "bold #92658F",
+  "code": "#534D65",
+  "codeBg": "#E9E4F0",
+  "diffAdded": "#397C63",
+  "diffRemoved": "#B45170",
+  "warning": "#956D38",
+  "muted": "#746B85",
+  "accent": "#92658F",
+  "approval": {
+    "plan": "#46799F",
+    "default": "#397C63",
+    "edit": "#956D38",
+    "review": "#826BA0",
+    "audit": "#B45170",
+    "full": "bold #A45C36"
+  },
+  "status": {
+    "input": "#47828A",
+    "output": "#826BA0",
+    "total": "#956D38",
+    "path": "#46799F",
+    "tools": "#397C63",
+    "elapsed": "#A45C36",
+    "agents-running": "#527E9E",
+    "scrollbar": "#C9BFD5",
+    "scrollbar-thumb": "#746B85",
+    "session-cache-input": "#47828A",
+    "session-cache-hit-rate": "#397C63",
+    "session-cache-read": "#47828A",
+    "session-cache-write": "#98649E",
+    "session-cache-miss": "#B45170",
+    "session-cache-miss-rate": "#B45170"
+  },
+  "gauges": {
+    "context": [
+      {
+        "from": 95,
+        "color": "bold #ffffff on #b4233c"
+      },
+      {
+        "from": 90,
+        "color": "bold #B45170"
+      },
+      {
+        "from": 80,
+        "color": "#B45170"
+      },
+      {
+        "from": 70,
+        "color": "#A45C36"
+      },
+      {
+        "from": 60,
+        "color": "#956D38"
+      },
+      {
+        "from": 50,
+        "color": "#956D38"
+      },
+      {
+        "from": 35,
+        "color": "#397C63"
+      },
+      {
+        "from": 20,
+        "color": "#47828A"
+      },
+      {
+        "from": 0,
+        "color": "#46799F"
+      }
+    ],
+    "thinking": [
+      {
+        "match": [
+          "off",
+          "none"
+        ],
+        "color": "#746B85"
+      },
+      {
+        "match": "default",
+        "color": "#746B85"
+      },
+      {
+        "match": "minimal",
+        "color": "#46799F"
+      },
+      {
+        "match": "low",
+        "color": "#47828A"
+      },
+      {
+        "match": "medium",
+        "color": "#397C63"
+      },
+      {
+        "match": "high",
+        "color": "#956D38"
+      },
+      {
+        "match": "xhigh",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": [
+          "extra_high",
+          "extra-high",
+          "extra high",
+          "very_high",
+          "very-high"
+        ],
+        "color": "bold #A45C36"
+      },
+      {
+        "match": [
+          "max",
+          "maximum"
+        ],
+        "color": "bold #B45170"
+      }
+    ],
+    "model": [
+      {
+        "regex": "fable",
+        "color": "bold #A45C36"
+      },
+      {
+        "regex": "opus",
+        "color": "#956D38"
+      },
+      {
+        "regex": "sonnet",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "haiku",
+        "color": "#B45170"
+      },
+      {
+        "regex": "astro",
+        "color": "bold #47828A"
+      },
+      {
+        "regex": "(^|[^a-z])(sol|gpt)([^a-z]|$)|(^|[^a-z])o[134]([^a-z0-9]|$)",
+        "color": "#397C63"
+      },
+      {
+        "regex": "terra",
+        "color": "#397C63"
+      },
+      {
+        "regex": "luna",
+        "color": "#46799F"
+      },
+      {
+        "regex": "grok",
+        "color": "bold #534D65"
+      },
+      {
+        "regex": "deepseek",
+        "color": "#46799F"
+      },
+      {
+        "regex": "argon|qwen|qwq|qvq",
+        "color": "bold #826BA0"
+      },
+      {
+        "regex": "gemini|gemma",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "kimi|moonshot",
+        "color": "#46799F"
+      },
+      {
+        "regex": "glm|chatglm|zhipu",
+        "color": "#47828A"
+      },
+      {
+        "regex": "minimax|abab",
+        "color": "#B45170"
+      },
+      {
+        "regex": "mistral|devstral|codestral|mixtral|llama",
+        "color": "#A45C36"
+      }
+    ],
+    "context-window": [
+      {
+        "from": 1000000,
+        "color": "bold #A45C36"
+      },
+      {
+        "from": 500000,
+        "color": "#956D38"
+      },
+      {
+        "from": 200000,
+        "color": "#397C63"
+      },
+      {
+        "from": 64000,
+        "color": "#46799F"
+      },
+      {
+        "from": 0,
+        "color": "#746B85"
+      }
+    ],
+    "tier": [
+      {
+        "match": "priority",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": "flex",
+        "color": "#397C63"
+      },
+      {
+        "match": "auto",
+        "color": "#46799F"
+      },
+      {
+        "match": [
+          "standard_only",
+          "standard-only",
+          "standard only",
+          "standard"
+        ],
+        "color": "#746B85"
+      },
+      {
+        "match": "default",
+        "color": "#746B85"
+      }
+    ],
+    "speed": [
+      {
+        "match": "ultrafast",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": "fast",
+        "color": "#956D38"
+      },
+      {
+        "match": [
+          "normal",
+          "standard",
+          "default"
+        ],
+        "color": "#746B85"
+      }
+    ],
+    "prompt-set": [
+      {
+        "match": "cat",
+        "color": "#92658F"
+      },
+      {
+        "match": "reverse",
+        "color": "#826BA0"
+      },
+      {
+        "match": "search",
+        "color": "#47828A"
+      },
+      {
+        "match": "security",
+        "color": "#B45170"
+      }
+    ],
+    "provider": [
+      {
+        "regex": "claude|anthropic",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "gpt|openai",
+        "color": "#397C63"
+      },
+      {
+        "regex": "grok|^xai",
+        "color": "#534D65"
+      },
+      {
+        "regex": "gemini",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "deepseek",
+        "color": "#46799F"
+      },
+      {
+        "regex": "^meta",
+        "color": "#47828A"
+      },
+      {
+        "regex": "mistral",
+        "color": "#956D38"
+      },
+      {
+        "regex": "qwen|alibaba|dashscope|aliyun",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "kimi|moonshot",
+        "color": "#46799F"
+      },
+      {
+        "regex": "glm|zhipu|z\\.ai|bigmodel",
+        "color": "#47828A"
+      },
+      {
+        "regex": "minimax",
+        "color": "#B45170"
+      },
+      {
+        "regex": "ollama|llama\\.cpp|lmstudio|lm\\.studio|local",
+        "color": "#397C63"
+      },
+      {
+        "regex": "openrouter",
+        "color": "#98649E"
+      },
+      {
+        "regex": "cerebras|groq",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "google|vertex",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "azure",
+        "color": "#527E9E"
+      }
+    ],
+    "extended-trigger": [
+      {
+        "match": "high",
+        "color": "#B45170"
+      },
+      {
+        "match": "medium",
+        "color": "#956D38"
+      },
+      {
+        "match": "low",
+        "color": "#397C63"
+      }
+    ],
+    "extended-primary": [
+      {
+        "match": "on",
+        "color": "#397C63"
+      },
+      {
+        "match": "off",
+        "color": "#746B85"
+      }
+    ],
+    "mode": [
+      {
+        "match": "plan",
+        "color": "bold #956D38"
+      },
+      {
+        "match": "work",
+        "color": "bold #527E9E"
+      },
+      {
+        "match": "review",
+        "color": "bold #527E9E"
+      }
+    ],
+    "topic": [
+      {
+        "match": "*",
+        "color": "#98649E"
+      }
+    ],
+    "agents": [
+      {
+        "match": [
+          "on",
+          "enabled"
+        ],
+        "color": "#397C63"
+      },
+      {
+        "match": [
+          "off",
+          "disabled"
+        ],
+        "color": "#746B85"
+      }
+    ],
+    "session-cache-hit-rate": [
+      {
+        "from": 95,
+        "color": "bold #397C63"
+      },
+      {
+        "from": 80,
+        "color": "#397C63"
+      },
+      {
+        "from": 60,
+        "color": "#397C63"
+      },
+      {
+        "from": 40,
+        "color": "#956D38"
+      },
+      {
+        "from": 20,
+        "color": "#A45C36"
+      },
+      {
+        "from": 0,
+        "color": "#B45170"
+      }
+    ],
+    "session-cache-miss-rate": [
+      {
+        "from": 80,
+        "color": "bold #B45170"
+      },
+      {
+        "from": 60,
+        "color": "#A45C36"
+      },
+      {
+        "from": 40,
+        "color": "#956D38"
+      },
+      {
+        "from": 20,
+        "color": "#397C63"
+      },
+      {
+        "from": 5,
+        "color": "#397C63"
+      },
+      {
+        "from": 0,
+        "color": "bold #397C63"
+      }
+    ],
+    "approval-provider": [
+      {
+        "regex": "claude|anthropic",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "gpt|openai",
+        "color": "#397C63"
+      },
+      {
+        "regex": "grok|^xai",
+        "color": "#534D65"
+      },
+      {
+        "regex": "gemini",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "deepseek",
+        "color": "#46799F"
+      },
+      {
+        "regex": "^meta",
+        "color": "#47828A"
+      },
+      {
+        "regex": "mistral",
+        "color": "#956D38"
+      },
+      {
+        "regex": "qwen|alibaba|dashscope|aliyun",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "kimi|moonshot",
+        "color": "#46799F"
+      },
+      {
+        "regex": "glm|zhipu|z\\.ai|bigmodel",
+        "color": "#47828A"
+      },
+      {
+        "regex": "minimax",
+        "color": "#B45170"
+      },
+      {
+        "regex": "ollama|llama\\.cpp|lmstudio|lm\\.studio|local",
+        "color": "#397C63"
+      },
+      {
+        "regex": "openrouter",
+        "color": "#98649E"
+      },
+      {
+        "regex": "cerebras|groq",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "google|vertex",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "azure",
+        "color": "#527E9E"
+      }
+    ],
+    "approval-model": [
+      {
+        "regex": "fable",
+        "color": "bold #A45C36"
+      },
+      {
+        "regex": "opus",
+        "color": "#956D38"
+      },
+      {
+        "regex": "sonnet",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "haiku",
+        "color": "#B45170"
+      },
+      {
+        "regex": "astro",
+        "color": "bold #47828A"
+      },
+      {
+        "regex": "(^|[^a-z])(sol|gpt)([^a-z]|$)|(^|[^a-z])o[134]([^a-z0-9]|$)",
+        "color": "#397C63"
+      },
+      {
+        "regex": "terra",
+        "color": "#397C63"
+      },
+      {
+        "regex": "luna",
+        "color": "#46799F"
+      },
+      {
+        "regex": "grok",
+        "color": "bold #534D65"
+      },
+      {
+        "regex": "deepseek",
+        "color": "#46799F"
+      },
+      {
+        "regex": "argon|qwen|qwq|qvq",
+        "color": "bold #826BA0"
+      },
+      {
+        "regex": "gemini|gemma",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "kimi|moonshot",
+        "color": "#46799F"
+      },
+      {
+        "regex": "glm|chatglm|zhipu",
+        "color": "#47828A"
+      },
+      {
+        "regex": "minimax|abab",
+        "color": "#B45170"
+      },
+      {
+        "regex": "mistral|devstral|codestral|mixtral|llama",
+        "color": "#A45C36"
+      }
+    ],
+    "approval-thinking": [
+      {
+        "match": [
+          "off",
+          "none"
+        ],
+        "color": "#746B85"
+      },
+      {
+        "match": "default",
+        "color": "#746B85"
+      },
+      {
+        "match": "minimal",
+        "color": "#46799F"
+      },
+      {
+        "match": "low",
+        "color": "#47828A"
+      },
+      {
+        "match": "medium",
+        "color": "#397C63"
+      },
+      {
+        "match": "high",
+        "color": "#956D38"
+      },
+      {
+        "match": "xhigh",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": [
+          "extra_high",
+          "extra-high",
+          "extra high",
+          "very_high",
+          "very-high"
+        ],
+        "color": "bold #A45C36"
+      },
+      {
+        "match": [
+          "max",
+          "maximum"
+        ],
+        "color": "bold #B45170"
+      }
+    ],
+    "approval-tier": [
+      {
+        "match": "priority",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": "flex",
+        "color": "#397C63"
+      },
+      {
+        "match": "auto",
+        "color": "#46799F"
+      },
+      {
+        "match": [
+          "standard_only",
+          "standard-only",
+          "standard only",
+          "standard"
+        ],
+        "color": "#746B85"
+      },
+      {
+        "match": "default",
+        "color": "#746B85"
+      }
+    ],
+    "approval-speed": [
+      {
+        "match": "ultrafast",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": "fast",
+        "color": "#956D38"
+      },
+      {
+        "match": [
+          "normal",
+          "standard",
+          "default"
+        ],
+        "color": "#746B85"
+      }
+    ],
+    "approval-context": [
+      {
+        "regex": "^(?:[1-9]\\d*(?:\\.\\d+)?\\s*M|\\d{4,}(?:\\.\\d+)?\\s*K|[1-9]\\d{6,}|[1-9]\\d{0,2}(?:,\\d{3}){2,})$",
+        "color": "bold #A45C36"
+      },
+      {
+        "regex": "^(?:0\\.[5-9]\\d*\\s*M|[5-9]\\d{2}(?:\\.\\d+)?\\s*K|[5-9]\\d{5}|[5-9]\\d{2},\\d{3})$",
+        "color": "#956D38"
+      },
+      {
+        "regex": "^(?:0\\.[2-4]\\d*\\s*M|[2-4]\\d{2}(?:\\.\\d+)?\\s*K|[2-4]\\d{5}|[2-4]\\d{2},\\d{3})$",
+        "color": "#397C63"
+      },
+      {
+        "regex": "^(?:0\\.(?:0(?:6[4-9]\\d*|[7-9]\\d*)|1\\d*)\\s*M|(?:6[4-9]|[7-9]\\d|1\\d{2})(?:\\.\\d+)?\\s*K|(?:6[4-9]|[7-9]\\d|1\\d{2}),?\\d{3})$",
+        "color": "#46799F"
+      },
+      {
+        "match": "*",
+        "color": "#746B85"
+      }
+    ],
+    "extended-provider": [
+      {
+        "regex": "claude|anthropic",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "gpt|openai",
+        "color": "#397C63"
+      },
+      {
+        "regex": "grok|^xai",
+        "color": "#534D65"
+      },
+      {
+        "regex": "gemini",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "deepseek",
+        "color": "#46799F"
+      },
+      {
+        "regex": "^meta",
+        "color": "#47828A"
+      },
+      {
+        "regex": "mistral",
+        "color": "#956D38"
+      },
+      {
+        "regex": "qwen|alibaba|dashscope|aliyun",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "kimi|moonshot",
+        "color": "#46799F"
+      },
+      {
+        "regex": "glm|zhipu|z\\.ai|bigmodel",
+        "color": "#47828A"
+      },
+      {
+        "regex": "minimax",
+        "color": "#B45170"
+      },
+      {
+        "regex": "ollama|llama\\.cpp|lmstudio|lm\\.studio|local",
+        "color": "#397C63"
+      },
+      {
+        "regex": "openrouter",
+        "color": "#98649E"
+      },
+      {
+        "regex": "cerebras|groq",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "google|vertex",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "azure",
+        "color": "#527E9E"
+      }
+    ],
+    "extended-model": [
+      {
+        "regex": "fable",
+        "color": "bold #A45C36"
+      },
+      {
+        "regex": "opus",
+        "color": "#956D38"
+      },
+      {
+        "regex": "sonnet",
+        "color": "#A45C36"
+      },
+      {
+        "regex": "haiku",
+        "color": "#B45170"
+      },
+      {
+        "regex": "astro",
+        "color": "bold #47828A"
+      },
+      {
+        "regex": "(^|[^a-z])(sol|gpt)([^a-z]|$)|(^|[^a-z])o[134]([^a-z0-9]|$)",
+        "color": "#397C63"
+      },
+      {
+        "regex": "terra",
+        "color": "#397C63"
+      },
+      {
+        "regex": "luna",
+        "color": "#46799F"
+      },
+      {
+        "regex": "grok",
+        "color": "bold #534D65"
+      },
+      {
+        "regex": "deepseek",
+        "color": "#46799F"
+      },
+      {
+        "regex": "argon|qwen|qwq|qvq",
+        "color": "bold #826BA0"
+      },
+      {
+        "regex": "gemini|gemma",
+        "color": "#826BA0"
+      },
+      {
+        "regex": "kimi|moonshot",
+        "color": "#46799F"
+      },
+      {
+        "regex": "glm|chatglm|zhipu",
+        "color": "#47828A"
+      },
+      {
+        "regex": "minimax|abab",
+        "color": "#B45170"
+      },
+      {
+        "regex": "mistral|devstral|codestral|mixtral|llama",
+        "color": "#A45C36"
+      }
+    ],
+    "extended-thinking": [
+      {
+        "match": [
+          "off",
+          "none"
+        ],
+        "color": "#746B85"
+      },
+      {
+        "match": "default",
+        "color": "#746B85"
+      },
+      {
+        "match": "minimal",
+        "color": "#46799F"
+      },
+      {
+        "match": "low",
+        "color": "#47828A"
+      },
+      {
+        "match": "medium",
+        "color": "#397C63"
+      },
+      {
+        "match": "high",
+        "color": "#956D38"
+      },
+      {
+        "match": "xhigh",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": [
+          "extra_high",
+          "extra-high",
+          "extra high",
+          "very_high",
+          "very-high"
+        ],
+        "color": "bold #A45C36"
+      },
+      {
+        "match": [
+          "max",
+          "maximum"
+        ],
+        "color": "bold #B45170"
+      }
+    ],
+    "extended-tier": [
+      {
+        "match": "priority",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": "flex",
+        "color": "#397C63"
+      },
+      {
+        "match": "auto",
+        "color": "#46799F"
+      },
+      {
+        "match": [
+          "standard_only",
+          "standard-only",
+          "standard only",
+          "standard"
+        ],
+        "color": "#746B85"
+      },
+      {
+        "match": "default",
+        "color": "#746B85"
+      }
+    ],
+    "extended-speed": [
+      {
+        "match": "ultrafast",
+        "color": "bold #A45C36"
+      },
+      {
+        "match": "fast",
+        "color": "#956D38"
+      },
+      {
+        "match": [
+          "normal",
+          "standard",
+          "default"
+        ],
+        "color": "#746B85"
+      }
+    ],
+    "extended-context": [
+      {
+        "regex": "^(?:[1-9]\\d*(?:\\.\\d+)?\\s*M|\\d{4,}(?:\\.\\d+)?\\s*K|[1-9]\\d{6,}|[1-9]\\d{0,2}(?:,\\d{3}){2,})$",
+        "color": "bold #A45C36"
+      },
+      {
+        "regex": "^(?:0\\.[5-9]\\d*\\s*M|[5-9]\\d{2}(?:\\.\\d+)?\\s*K|[5-9]\\d{5}|[5-9]\\d{2},\\d{3})$",
+        "color": "#956D38"
+      },
+      {
+        "regex": "^(?:0\\.[2-4]\\d*\\s*M|[2-4]\\d{2}(?:\\.\\d+)?\\s*K|[2-4]\\d{5}|[2-4]\\d{2},\\d{3})$",
+        "color": "#397C63"
+      },
+      {
+        "regex": "^(?:0\\.(?:0(?:6[4-9]\\d*|[7-9]\\d*)|1\\d*)\\s*M|(?:6[4-9]|[7-9]\\d|1\\d{2})(?:\\.\\d+)?\\s*K|(?:6[4-9]|[7-9]\\d|1\\d{2}),?\\d{3})$",
+        "color": "#46799F"
+      },
+      {
+        "match": "*",
+        "color": "#746B85"
+      }
+    ]
+  },
+  "syntax": {
+    "keyword": "#98649E",
+    "string": "#397C63",
+    "number": "#956D38",
+    "comment": "#746B85",
+    "type": "#527E9E",
+    "function": "#92658F",
+    "operator": "#534D65",
+    "punctuation": "#52738D"
+  },
+  "diffAddedBg": "#DCECE5",
+  "diffRemovedBg": "#F0DCE4",
+  "diffAddedWord": "#B9DCCB",
+  "diffRemovedWord": "#E6B9CD",
+  "fallback256": {
+    "chrome": "grey46",
+    "rule": "silver",
+    "user": "grey35",
+    "image": "grey35",
+    "thinking": "grey46",
+    "tool": "grey42",
+    "ok": "grey35",
+    "fail": "indianred",
+    "work": "grey46",
+    "plan": "grey42",
+    "custom": "grey46",
+    "review": "grey46",
+    "selected": "bold grey46",
+    "heading": "bold grey46",
+    "code": "grey35",
+    "codeBg": "grey84",
+    "diffAdded": "grey35",
+    "diffRemoved": "indianred",
+    "warning": "grey42",
+    "muted": "grey46",
+    "accent": "grey46",
+    "approval": {
+      "plan": "grey46",
+      "default": "grey35",
+      "edit": "grey42",
+      "review": "grey46",
+      "audit": "indianred",
+      "full": "bold indianred"
+    },
+    "status": {
+      "input": "grey46",
+      "output": "grey46",
+      "total": "grey42",
+      "path": "grey46",
+      "tools": "grey35",
+      "elapsed": "indianred",
+      "agents-running": "grey46",
+      "scrollbar": "silver",
+      "scrollbar-thumb": "grey46",
+      "session-cache-input": "grey46",
+      "session-cache-hit-rate": "grey35",
+      "session-cache-read": "grey46",
+      "session-cache-write": "grey46",
+      "session-cache-miss": "indianred",
+      "session-cache-miss-rate": "indianred"
+    },
+    "syntax": {
+      "keyword": "grey46",
+      "string": "grey35",
+      "number": "grey42",
+      "comment": "grey46",
+      "type": "grey46",
+      "function": "grey46",
+      "operator": "grey35",
+      "punctuation": "grey42"
+    },
+    "diffAddedBg": "grey84",
+    "diffRemovedBg": "grey84",
+    "diffAddedWord": "silver",
+    "diffRemovedWord": "grey84"
+  }
+}
