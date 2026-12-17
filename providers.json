@@ -22072,6 +22072,35 @@
     "protocol": "responses",
     "baseUri": "https://api.openai.com/v1/",
     "models": {
+      "gpt-6.3-astra": {
+        "contextWindow": 872000,
+        "contextWindows": [
+          272000,
+          872000
+        ],
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra",
+          "persistent"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "audioInput": true,
+        "responses": {
+          "systemAsDeveloper": true
+        },
+        "serviceTiers": [
+          "priority"
+        ],
+        "speeds": [
+          "fast"
+        ]
+      },
       "gpt-6.2-sol": {
         "contextWindow": 872000,
         "contextWindows": [
