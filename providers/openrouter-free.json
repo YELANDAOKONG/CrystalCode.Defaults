@@ -80,23 +80,42 @@
         "contextWindow": 1000000,
         "maxTokens": 900000
       },
-      "meta/muse-ember-1.1:free": {
+      "scaledown/toolcall-fast:free": {
+        "contextWindow": 100000,
+        "maxTokens": 90000
+      },
+      "prime-intellect/intellect-4:free": {
         "contextWindow": 1048576,
-        "maxTokens": 524288,
+        "maxTokens": 131072,
         "thinking": true,
         "thinkingEfforts": [
-          "minimal",
           "low",
-          "medium",
           "high",
-          "xhigh",
           "max"
         ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "audioInput": true,
-        "videoInput": true,
-        "fileInput": true
+        "thinkingCanDisable": false
+      },
+      "z-ai/glm-5.3:free": {
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingCanDisable": false
+      },
+      "~z-ai/glm-latest:free": {
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingCanDisable": false
       }
     }
   }

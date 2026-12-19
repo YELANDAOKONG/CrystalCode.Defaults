@@ -2178,7 +2178,7 @@
         },
         "meta-llama/llama-3.1-70b-instruct": {
           "contextWindow": 131072,
-          "maxTokens": 16384
+          "maxTokens": 8192
         },
         "meta-llama/llama-3.1-8b-instruct": {
           "contextWindow": 131072,
@@ -2198,7 +2198,7 @@
           "imageInput": true
         },
         "meta-llama/llama-4-scout": {
-          "contextWindow": 1310720,
+          "contextWindow": 327680,
           "maxTokens": 16384,
           "imageInput": true
         },
@@ -2262,19 +2262,6 @@
           "thinkingCanDisable": false,
           "imageInput": true
         },
-        "meta/muse-spark-1.2-contributor": {
-          "contextWindow": 1048576,
-          "maxTokens": 943718,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true
-        },
         "meta/muse-spark-1.3": {
           "contextWindow": 1048576,
           "maxTokens": 943718,
@@ -2286,20 +2273,6 @@
             "high",
             "xhigh",
             "max"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true
-        },
-        "meta/muse-spark-1.3-contributor": {
-          "contextWindow": 1048576,
-          "maxTokens": 943718,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
           ],
           "thinkingCanDisable": false,
           "imageInput": true
@@ -2474,7 +2447,7 @@
           ]
         },
         "nvidia/nemotron-3.5-lightning": {
-          "contextWindow": 1048576,
+          "contextWindow": 262144,
           "maxTokens": 235929,
           "thinking": true
         },
@@ -2692,12 +2665,12 @@
         },
         "qwen/qwen3.8-2.4t-a95b": {
           "contextWindow": 1000000,
-          "maxTokens": 909000,
+          "maxTokens": 900000,
           "thinking": true,
           "thinkingEfforts": [
             "low",
             "medium",
-            "high"
+            "xhigh"
           ],
           "thinkingCanDisable": false
         },
@@ -2708,7 +2681,7 @@
           "thinkingEfforts": [
             "low",
             "medium",
-            "high"
+            "xhigh"
           ],
           "imageInput": true
         },
@@ -2828,7 +2801,7 @@
         },
         "thinkingmachines/inkling": {
           "contextWindow": 1048576,
-          "maxTokens": 471859,
+          "maxTokens": 262144,
           "thinking": true,
           "thinkingEfforts": [
             "minimal",
@@ -3000,11 +2973,6 @@
           "maxTokens": 131072,
           "thinking": true
         },
-        "z-ai/glm-5-turbo": {
-          "contextWindow": 202752,
-          "maxTokens": 131072,
-          "thinking": true
-        },
         "z-ai/glm-5.1": {
           "contextWindow": 204800,
           "maxTokens": 128000,
@@ -3016,7 +2984,7 @@
           "thinking": true,
           "thinkingEfforts": [
             "high",
-            "max"
+            "xhigh"
           ]
         },
         "z-ai/glm-5.3": {
@@ -3439,7 +3407,7 @@
         },
         "ricursiveai/ripple-65b-preview": {
           "contextWindow": 131072,
-          "maxTokens": 131072,
+          "maxTokens": 117964,
           "thinking": true
         },
         "tencent/hy4-flash": {
@@ -3687,13 +3655,6 @@
           "contextWindow": 4096,
           "maxTokens": 3686
         },
-        "inclusionai/ling-3.0-flash-vl": {
-          "contextWindow": 131072,
-          "maxTokens": 32768,
-          "thinking": true,
-          "imageInput": true,
-          "videoInput": true
-        },
         "inclusionai/ling-3.2-air": {
           "contextWindow": 262144,
           "maxTokens": 32768,
@@ -3857,17 +3818,6 @@
           "videoInput": true,
           "fileInput": true
         },
-        "z-ai/glm-4.5": {
-          "contextWindow": 131072,
-          "maxTokens": 98304,
-          "thinking": true
-        },
-        "z-ai/glm-4.5v": {
-          "contextWindow": 65536,
-          "maxTokens": 16384,
-          "thinking": true,
-          "imageInput": true
-        },
         "z-ai/glm-5.1:tee": {
           "contextWindow": 202752,
           "maxTokens": 65535,
@@ -3948,15 +3898,6 @@
           "videoInput": true,
           "fileInput": true
         },
-        "~google/gemini-hydrogen-latest": {
-          "contextWindow": 1048576,
-          "maxTokens": 943718,
-          "thinking": true,
-          "imageInput": true,
-          "audioInput": true,
-          "videoInput": true,
-          "fileInput": true
-        },
         "~google/gemini-neon-latest": {
           "contextWindow": 1048576,
           "maxTokens": 65536,
@@ -4020,6 +3961,129 @@
           "thinking": true,
           "imageInput": true,
           "videoInput": true
+        },
+        "deepseek/deepseek-v4.1-flash-1214": {
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true
+        },
+        "google/gemini-helium": {
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true,
+          "fileInput": true
+        },
+        "juice/juice-1": {
+          "contextWindow": 32000,
+          "maxTokens": 28800,
+          "imageInput": true
+        },
+        "meta/muse-ember-1.1": {
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true,
+          "fileInput": true
+        },
+        "meta/muse-glimmer-1.5": {
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true
+        },
+        "mistralai/mistral-5-flash": {
+          "contextWindow": 1048576,
+          "maxTokens": 262144,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "mistralai/mistral-5-nano": {
+          "contextWindow": 1048576,
+          "maxTokens": 262144,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
+        },
+        "nex-agi/nex-ic": {
+          "contextWindow": 262144,
+          "maxTokens": 235929,
+          "thinking": true,
+          "imageInput": true
+        },
+        "prime-intellect/intellect-4": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false
+        },
+        "~google/gemini-helium-latest": {
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true,
+          "fileInput": true
         }
       }
     },
@@ -4610,24 +4674,6 @@
           ],
           "thinkingCanDisable": false,
           "imageInput": true,
-          "fileInput": true
-        },
-        "meta/muse-ember-1.1:free": {
-          "contextWindow": 1048576,
-          "maxTokens": 524288,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "thinkingCanDisable": false,
-          "imageInput": true,
-          "audioInput": true,
-          "videoInput": true,
           "fileInput": true
         },
         "openai/gpt-5": {
@@ -16571,23 +16617,42 @@
         "contextWindow": 1000000,
         "maxTokens": 900000
       },
-      "meta/muse-ember-1.1:free": {
+      "scaledown/toolcall-fast:free": {
+        "contextWindow": 100000,
+        "maxTokens": 90000
+      },
+      "prime-intellect/intellect-4:free": {
         "contextWindow": 1048576,
-        "maxTokens": 524288,
+        "maxTokens": 131072,
         "thinking": true,
         "thinkingEfforts": [
-          "minimal",
           "low",
-          "medium",
           "high",
-          "xhigh",
           "max"
         ],
-        "thinkingCanDisable": false,
-        "imageInput": true,
-        "audioInput": true,
-        "videoInput": true,
-        "fileInput": true
+        "thinkingCanDisable": false
+      },
+      "z-ai/glm-5.3:free": {
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingCanDisable": false
+      },
+      "~z-ai/glm-latest:free": {
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "thinking": true,
+        "thinkingEfforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingCanDisable": false
       }
     }
   },
