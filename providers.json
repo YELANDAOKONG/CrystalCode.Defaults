@@ -14308,6 +14308,24 @@
           "videoInput": true,
           "fileInput": true,
           "textTools": true
+        },
+        "muse-ember-1.1": {
+          "contextWindow": 1048576,
+          "maxTokens": 270000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true,
+          "fileInput": true,
+          "textTools": true
         }
       }
     },
@@ -14648,6 +14666,28 @@
       }
     },
     {
+      "protocol": "gemini",
+      "baseUri": "https://opencode.ai/inference/google/v1beta/",
+      "models": {
+        "gemini-helium": {
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "audioInput": true,
+          "videoInput": true
+        }
+      }
+    },
+    {
       "protocol": "openai",
       "baseUri": "https://opencode.ai/inference/openai/v1/",
       "replayReasoningContent": true,
@@ -14844,6 +14884,40 @@
           "imageInput": true,
           "audioInput": true,
           "videoInput": true
+        },
+        "deepseek-v4.1-flash-fast": {
+          "contextWindow": 1000000,
+          "maxTokens": 384000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "imageInput": true
+        },
+        "glm-5.3-fast": {
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false
+        },
+        "kimi-k3.1-pro-fast": {
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true
         }
       }
     }
@@ -14907,48 +14981,6 @@
           "imageInput": true,
           "textTools": true
         },
-        "muse-spark-1.2-contributor": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ],
-          "imageInput": true,
-          "textTools": true
-        },
-        "muse-spark-1.3-contributor": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ],
-          "imageInput": true,
-          "textTools": true
-        },
-        "muse-ember-1.1-free": {
-          "contextWindow": 1048576,
-          "maxTokens": 270000,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "imageInput": true,
-          "videoInput": true,
-          "fileInput": true
-        },
         "subq-savant-1.4-free": {
           "contextWindow": 4194304,
           "maxTokens": 4194304,
@@ -14960,6 +14992,24 @@
           ],
           "imageInput": true,
           "fileInput": true
+        },
+        "muse-ember-1.1": {
+          "contextWindow": 1048576,
+          "maxTokens": 270000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "thinkingCanDisable": false,
+          "imageInput": true,
+          "videoInput": true,
+          "fileInput": true,
+          "textTools": true
         }
       }
     },
@@ -15219,6 +15269,17 @@
             "medium",
             "high",
             "xhigh",
+            "max"
+          ],
+          "imageInput": true
+        },
+        "deepseek-v4.1-flash-fast": {
+          "contextWindow": 1000000,
+          "maxTokens": 384000,
+          "thinking": true,
+          "thinkingEfforts": [
+            "low",
+            "high",
             "max"
           ],
           "imageInput": true

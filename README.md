@@ -71,7 +71,7 @@ Provider definitions are read at startup. Restart the app after the file changes
 | `bigmodel` | `openai` | `https://open.bigmodel.cn/api/paas/v4/` |
 | `openrouter` | `openai`, `responses` | `https://openrouter.ai/api/v1/` |
 | `requesty` | `openai` | `https://router.requesty.ai/v1/` |
-| `opencode-zen` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/inference/openai/v1/`, `https://opencode.ai/inference/anthropic/v1/`, `https://opencode.ai/zen/v1/` |
+| `opencode-zen` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/inference/openai/v1/`, `https://opencode.ai/inference/anthropic/v1/`, `https://opencode.ai/zen/v1/`, `https://opencode.ai/inference/google/v1beta/` |
 | `opencode-go` | `responses`, `anthropic`, `gemini`, `openai` | `https://opencode.ai/inference/go/openai/v1/`, `https://opencode.ai/inference/go/anthropic/v1/`, `https://opencode.ai/zen/go/v1/` |
 | `commandcode` | `openai`, `responses`, `anthropic` | `https://api.commandcode.ai/provider/v1/` |
 | `bigmodel-intl` | `openai` | `https://api.z.ai/api/paas/v4/` |
