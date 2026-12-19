@@ -42,6 +42,14 @@
           "spot"
         ]
       },
+      "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true,
+        "serviceTiers": [
+          "spot"
+        ]
+      },
       "accounts/fireworks/models/gpt-oss-120b": {
         "contextWindow": 131072,
         "maxTokens": 32768,
@@ -170,6 +178,21 @@
         "imageInput": true
       },
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": {
+        "contextWindow": 1000000,
+        "thinking": true,
+        "imageInput": true
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us": {
         "contextWindow": 1048576,
         "thinking": true,
         "imageInput": true

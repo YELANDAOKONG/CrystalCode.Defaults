@@ -15946,18 +15946,6 @@
           ],
           "imageInput": true
         },
-        "meta/muse-spark-1.2-contributor": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ],
-          "imageInput": true
-        },
         "meta/muse-spark-1.3": {
           "contextWindow": 1048576,
           "maxTokens": 131072,
@@ -15969,18 +15957,6 @@
             "high",
             "xhigh",
             "max"
-          ],
-          "imageInput": true
-        },
-        "meta/muse-spark-1.3-contributor": {
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "thinking": true,
-          "thinkingEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
           ],
           "imageInput": true
         },
@@ -16269,9 +16245,6 @@
         "meta/muse-ember-1.1": {
           "contextWindow": 1048576
         },
-        "meta/muse-ember-1.1:free": {
-          "contextWindow": 1048576
-        },
         "meta/muse-spark-open": {
           "contextWindow": 1048576
         },
@@ -16302,9 +16275,6 @@
         "subquadratic/subq-savant-1.4": {
           "contextWindow": 4194304
         },
-        "subquadratic/subq-savant-1.4:free": {
-          "contextWindow": 4194304
-        },
         "tencent/hy4": {
           "contextWindow": 1024000
         },
@@ -16316,6 +16286,15 @@
         },
         "thinkingmachines/inkling-2-small": {
           "contextWindow": 1000000
+        },
+        "google/gemini-helium": {
+          "contextWindow": 1000000
+        },
+        "mistral/mistral-5-flash": {
+          "contextWindow": 1048576
+        },
+        "mistral/mistral-5-nano": {
+          "contextWindow": 1048576
         }
       }
     },
@@ -18270,14 +18249,14 @@
     "models": {
       "moonshotai/Kimi-K3": {
         "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "maxTokens": 1048576,
         "thinking": true,
         "imageInput": true,
         "thinkingCanDisable": false
       },
       "deepseek-ai/DeepSeek-V4-Pro": {
         "contextWindow": 1048576,
-        "maxTokens": 393216,
+        "maxTokens": 1048576,
         "thinking": true,
         "thinkingEfforts": [
           "low",
@@ -18287,7 +18266,7 @@
       },
       "deepseek-ai/DeepSeek-V4.1-Flash": {
         "contextWindow": 1048576,
-        "maxTokens": 393216,
+        "maxTokens": 1048576,
         "thinking": true,
         "thinkingEfforts": [
           "low",
@@ -18298,13 +18277,13 @@
       },
       "Qwen/Qwen3.8-27B": {
         "contextWindow": 262144,
-        "maxTokens": 65536,
+        "maxTokens": 262144,
         "thinking": true,
         "imageInput": true
       },
       "zai-org/GLM-5.3": {
         "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "maxTokens": 1048576,
         "thinking": true,
         "thinkingEfforts": [
           "low",
@@ -18503,7 +18482,13 @@
       },
       "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
         "contextWindow": 1048576,
-        "maxTokens": 393216,
+        "maxTokens": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+        "contextWindow": 1048576,
+        "maxTokens": 1048576,
         "thinking": true,
         "imageInput": true
       },
@@ -18593,6 +18578,12 @@
       "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
         "contextWindow": 131072
       },
+      "meta-models/Muse-Glimmer-1.5-30B": {
+        "contextWindow": 1048576,
+        "maxTokens": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
       "meta-models/Muse-Glimmer-30B": {
         "contextWindow": 131072,
         "thinking": true,
@@ -18667,11 +18658,6 @@
         "thinking": true,
         "imageInput": true
       },
-      "thinkingmachines/Inkling-Small": {
-        "contextWindow": 524288,
-        "thinking": true,
-        "imageInput": true
-      },
       "zai-org/GLM-4.6": {
         "contextWindow": 202752,
         "thinking": true
@@ -18727,6 +18713,14 @@
         ]
       },
       "accounts/fireworks/models/deepseek-v4p1-flash-1017": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true,
+        "serviceTiers": [
+          "spot"
+        ]
+      },
+      "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
         "contextWindow": 1048576,
         "thinking": true,
         "imageInput": true,
@@ -18862,6 +18856,21 @@
         "imageInput": true
       },
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
+        "contextWindow": 1048576,
+        "thinking": true,
+        "imageInput": true
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": {
+        "contextWindow": 1000000,
+        "thinking": true,
+        "imageInput": true
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us": {
         "contextWindow": 1048576,
         "thinking": true,
         "imageInput": true
