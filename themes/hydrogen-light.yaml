@@ -1,0 +1,621 @@
+chrome: '#687F8D'
+rule: '#D2E1E9'
+user: '#263B49'
+image: '#397B62'
+thinking: '#687F8D'
+tool: '#527FA8'
+ok: '#4C805E'
+fail: '#B44757'
+work: '#278EC5'
+plan: '#93682F'
+custom: '#765C98'
+review: '#398FB8'
+selected: 'bold #278EC5'
+heading: 'bold #278EC5'
+code: '#263B49'
+bg: '#F0F6FA'
+cardBg: '#F0F6FA'
+statusBg: '#F0F6FA'
+composerBg: '#F0F6FA'
+sidebarBg: '#F0F6FA'
+selectedBg: '#F0F6FA'
+codeBg: '#F0F6FA'
+userBg: '#F0F6FA'
+assistantBg: '#F0F6FA'
+thinkingBg: '#F0F6FA'
+toolBg: '#F0F6FA'
+resultBg: '#F0F6FA'
+errorBg: '#F0F6FA'
+approvalBg: '#F0F6FA'
+inlineCodeBg: '#F0F6FA'
+selectionBg: '#F0F6FA'
+syntax:
+  keyword: '#765C98'
+  string: '#397B62'
+  number: '#93682F'
+  comment: '#687F8D'
+  type: '#287F83'
+  function: '#398FB8'
+  operator: '#263B49'
+  punctuation: '#527FA8'
+diffAdded: '#4C805E'
+diffRemoved: '#B44757'
+diffAddedBg: '#F0F6FA'
+diffRemovedBg: '#F0F6FA'
+diffAddedWord: '#F0F6FA'
+diffRemovedWord: '#F0F6FA'
+warning: '#93682F'
+muted: '#687F8D'
+accent: '#278EC5'
+approval:
+  plan: '#278EC5'
+  default: '#287F83'
+  edit: '#93682F'
+  review: '#765C98'
+  audit: '#A94F75'
+  full: 'bold #AD5D3F'
+status:
+  input: '#247F91'
+  output: '#765C98'
+  total: '#93682F'
+  path: '#426F9A'
+  tools: '#4C805E'
+  elapsed: '#AD5D3F'
+  agents-running: '#278EC5'
+  scrollbar: '#D2E1E9'
+  scrollbar-thumb: '#687F8D'
+  session-cache-input: '#247F91'
+  session-cache-hit-rate: '#4C805E'
+  session-cache-read: '#247F91'
+  session-cache-write: '#765C98'
+  session-cache-miss: '#B44757'
+  session-cache-miss-rate: '#B44757'
+gauges:
+  context:
+  - color: 'bold #B44757'
+    from: 95
+  - color: '#B44757'
+    from: 90
+  - color: '#BD6670'
+    from: 80
+  - color: '#AD5D3F'
+    from: 70
+  - color: '#93682F'
+    from: 60
+  - color: '#748A3E'
+    from: 50
+  - color: '#4C805E'
+    from: 35
+  - color: '#287F83'
+    from: 20
+  - color: '#247F91'
+    from: 0
+  thinking:
+  - color: '#687F8D'
+    match:
+    - 'off'
+    - none
+  - color: '#687F8D'
+    match: default
+  - color: '#426F9A'
+    match: minimal
+  - color: '#287F83'
+    match: low
+  - color: '#4C805E'
+    match: medium
+  - color: '#93682F'
+    match: high
+  - color: 'bold #AD5D3F'
+    match: xhigh
+  - color: 'bold #AD5D3F'
+    match:
+    - extra_high
+    - extra-high
+    - extra high
+    - very_high
+    - very-high
+  - color: 'bold #B44757'
+    match:
+    - max
+    - maximum
+  model:
+  - color: 'bold #93651F'
+    regex: fable
+  - color: '#93651F'
+    regex: opus
+  - color: '#AD5D3F'
+    regex: sonnet
+  - color: '#98647A'
+    regex: haiku
+  - color: 'bold #287F83'
+    regex: astro
+  - color: '#397B62'
+    regex: (^|[^a-z])(sol|gpt)([^a-z]|$)|(^|[^a-z])o[134]([^a-z0-9]|$)
+  - color: '#4C805E'
+    regex: terra
+  - color: '#527FA8'
+    regex: luna
+  - color: 'bold #263B49'
+    regex: grok
+  - color: '#426F9A'
+    regex: deepseek
+  - color: 'bold #765C98'
+    regex: argon|qwen|qwq|qvq
+  - color: '#527FA8'
+    regex: gemini|gemma
+  - color: '#426F9A'
+    regex: kimi|moonshot
+  - color: '#287F83'
+    regex: glm|chatglm|zhipu
+  - color: '#A94F75'
+    regex: minimax|abab
+  - color: '#AD5D3F'
+    regex: mistral|devstral|codestral|mixtral|llama
+  context-window:
+  - color: 'bold #93651F'
+    from: 1000000
+  - color: '#93682F'
+    from: 500000
+  - color: '#287F83'
+    from: 200000
+  - color: '#247F91'
+    from: 64000
+  - color: '#687F8D'
+    from: 0
+  tier:
+  - color: 'bold #AD5D3F'
+    match: priority
+  - color: '#4C805E'
+    match: flex
+  - color: '#247F91'
+    match: auto
+  - color: '#687F8D'
+    match:
+    - standard_only
+    - standard-only
+    - standard only
+    - standard
+  - color: '#687F8D'
+    match: default
+  speed:
+  - color: 'bold #AD5D3F'
+    match: ultrafast
+  - color: '#93682F'
+    match: fast
+  - color: '#687F8D'
+    match:
+    - normal
+    - standard
+    - default
+  prompt-set:
+  - color: '#A94F75'
+    match: cat
+  - color: '#765C98'
+    match: reverse
+  - color: '#247F91'
+    match: search
+  - color: '#B44757'
+    match: security
+  provider:
+  - color: '#AD5D3F'
+    regex: claude|anthropic
+  - color: '#397B62'
+    regex: gpt|openai
+  - color: 'bold #263B49'
+    regex: grok|^xai
+  - color: '#527FA8'
+    regex: gemini
+  - color: '#426F9A'
+    regex: deepseek
+  - color: '#287F9C'
+    regex: ^meta
+  - color: '#AD5D3F'
+    regex: mistral
+  - color: '#765C98'
+    regex: qwen|alibaba|dashscope|aliyun
+  - color: '#426F9A'
+    regex: kimi|moonshot
+  - color: '#287F83'
+    regex: glm|zhipu|z\.ai|bigmodel
+  - color: '#A94F75'
+    regex: minimax
+  - color: '#397B62'
+    regex: ollama|llama\.cpp|lmstudio|lm\.studio|local
+  - color: '#765C98'
+    regex: openrouter
+  - color: '#AD5D3F'
+    regex: cerebras|groq
+  - color: '#527FA8'
+    regex: google|vertex
+  - color: '#247F91'
+    regex: azure
+  extended-trigger:
+  - color: '#B44757'
+    match: high
+  - color: '#93682F'
+    match: medium
+  - color: '#4C805E'
+    match: low
+  extended-primary:
+  - color: '#287F83'
+    match: 'on'
+  - color: '#687F8D'
+    match: 'off'
+  mode:
+  - color: 'bold #93682F'
+    match: plan
+  - color: 'bold #278EC5'
+    match: work
+  - color: 'bold #278EC5'
+    match: review
+  topic:
+  - color: '#765C98'
+    match: '*'
+  agents:
+  - color: '#4C805E'
+    match:
+    - 'on'
+    - enabled
+  - color: '#687F8D'
+    match:
+    - 'off'
+    - disabled
+  session-cache-hit-rate:
+  - color: 'bold #287F83'
+    from: 95
+  - color: '#4C805E'
+    from: 80
+  - color: '#748A3E'
+    from: 60
+  - color: '#93682F'
+    from: 40
+  - color: '#AD5D3F'
+    from: 20
+  - color: '#B44757'
+    from: 0
+  session-cache-miss-rate:
+  - color: 'bold #B44757'
+    from: 80
+  - color: '#AD5D3F'
+    from: 60
+  - color: '#93682F'
+    from: 40
+  - color: '#748A3E'
+    from: 20
+  - color: '#4C805E'
+    from: 5
+  - color: 'bold #287F83'
+    from: 0
+  approval-provider:
+  - color: '#AD5D3F'
+    regex: claude|anthropic
+  - color: '#397B62'
+    regex: gpt|openai
+  - color: 'bold #263B49'
+    regex: grok|^xai
+  - color: '#527FA8'
+    regex: gemini
+  - color: '#426F9A'
+    regex: deepseek
+  - color: '#287F9C'
+    regex: ^meta
+  - color: '#AD5D3F'
+    regex: mistral
+  - color: '#765C98'
+    regex: qwen|alibaba|dashscope|aliyun
+  - color: '#426F9A'
+    regex: kimi|moonshot
+  - color: '#287F83'
+    regex: glm|zhipu|z\.ai|bigmodel
+  - color: '#A94F75'
+    regex: minimax
+  - color: '#397B62'
+    regex: ollama|llama\.cpp|lmstudio|lm\.studio|local
+  - color: '#765C98'
+    regex: openrouter
+  - color: '#AD5D3F'
+    regex: cerebras|groq
+  - color: '#527FA8'
+    regex: google|vertex
+  - color: '#247F91'
+    regex: azure
+  approval-model:
+  - color: 'bold #93651F'
+    regex: fable
+  - color: '#93651F'
+    regex: opus
+  - color: '#AD5D3F'
+    regex: sonnet
+  - color: '#98647A'
+    regex: haiku
+  - color: 'bold #287F83'
+    regex: astro
+  - color: '#397B62'
+    regex: (^|[^a-z])(sol|gpt)([^a-z]|$)|(^|[^a-z])o[134]([^a-z0-9]|$)
+  - color: '#4C805E'
+    regex: terra
+  - color: '#527FA8'
+    regex: luna
+  - color: 'bold #263B49'
+    regex: grok
+  - color: '#426F9A'
+    regex: deepseek
+  - color: 'bold #765C98'
+    regex: argon|qwen|qwq|qvq
+  - color: '#527FA8'
+    regex: gemini|gemma
+  - color: '#426F9A'
+    regex: kimi|moonshot
+  - color: '#287F83'
+    regex: glm|chatglm|zhipu
+  - color: '#A94F75'
+    regex: minimax|abab
+  - color: '#AD5D3F'
+    regex: mistral|devstral|codestral|mixtral|llama
+  approval-thinking:
+  - color: '#687F8D'
+    match:
+    - 'off'
+    - none
+  - color: '#687F8D'
+    match: default
+  - color: '#426F9A'
+    match: minimal
+  - color: '#287F83'
+    match: low
+  - color: '#4C805E'
+    match: medium
+  - color: '#93682F'
+    match: high
+  - color: 'bold #AD5D3F'
+    match: xhigh
+  - color: 'bold #AD5D3F'
+    match:
+    - extra_high
+    - extra-high
+    - extra high
+    - very_high
+    - very-high
+  - color: 'bold #B44757'
+    match:
+    - max
+    - maximum
+  approval-tier:
+  - color: 'bold #AD5D3F'
+    match: priority
+  - color: '#4C805E'
+    match: flex
+  - color: '#247F91'
+    match: auto
+  - color: '#687F8D'
+    match:
+    - standard_only
+    - standard-only
+    - standard only
+    - standard
+  - color: '#687F8D'
+    match: default
+  approval-speed:
+  - color: 'bold #AD5D3F'
+    match: ultrafast
+  - color: '#93682F'
+    match: fast
+  - color: '#687F8D'
+    match:
+    - normal
+    - standard
+    - default
+  approval-context:
+  - color: 'bold #93651F'
+    regex: ^(?:[1-9]\d*(?:\.\d+)?\s*M|\d{4,}(?:\.\d+)?\s*K|[1-9]\d{6,}|[1-9]\d{0,2}(?:,\d{3}){2,})$
+  - color: '#93682F'
+    regex: ^(?:0\.[5-9]\d*\s*M|[5-9]\d{2}(?:\.\d+)?\s*K|[5-9]\d{5}|[5-9]\d{2},\d{3})$
+  - color: '#287F83'
+    regex: ^(?:0\.[2-4]\d*\s*M|[2-4]\d{2}(?:\.\d+)?\s*K|[2-4]\d{5}|[2-4]\d{2},\d{3})$
+  - color: '#247F91'
+    regex: ^(?:0\.(?:0(?:6[4-9]\d*|[7-9]\d*)|1\d*)\s*M|(?:6[4-9]|[7-9]\d|1\d{2})(?:\.\d+)?\s*K|(?:6[4-9]|[7-9]\d|1\d{2}),?\d{3})$
+  - color: '#687F8D'
+    match: '*'
+  extended-provider:
+  - color: '#AD5D3F'
+    regex: claude|anthropic
+  - color: '#397B62'
+    regex: gpt|openai
+  - color: 'bold #263B49'
+    regex: grok|^xai
+  - color: '#527FA8'
+    regex: gemini
+  - color: '#426F9A'
+    regex: deepseek
+  - color: '#287F9C'
+    regex: ^meta
+  - color: '#AD5D3F'
+    regex: mistral
+  - color: '#765C98'
+    regex: qwen|alibaba|dashscope|aliyun
+  - color: '#426F9A'
+    regex: kimi|moonshot
+  - color: '#287F83'
+    regex: glm|zhipu|z\.ai|bigmodel
+  - color: '#A94F75'
+    regex: minimax
+  - color: '#397B62'
+    regex: ollama|llama\.cpp|lmstudio|lm\.studio|local
+  - color: '#765C98'
+    regex: openrouter
+  - color: '#AD5D3F'
+    regex: cerebras|groq
+  - color: '#527FA8'
+    regex: google|vertex
+  - color: '#247F91'
+    regex: azure
+  extended-model:
+  - color: 'bold #93651F'
+    regex: fable
+  - color: '#93651F'
+    regex: opus
+  - color: '#AD5D3F'
+    regex: sonnet
+  - color: '#98647A'
+    regex: haiku
+  - color: 'bold #287F83'
+    regex: astro
+  - color: '#397B62'
+    regex: (^|[^a-z])(sol|gpt)([^a-z]|$)|(^|[^a-z])o[134]([^a-z0-9]|$)
+  - color: '#4C805E'
+    regex: terra
+  - color: '#527FA8'
+    regex: luna
+  - color: 'bold #263B49'
+    regex: grok
+  - color: '#426F9A'
+    regex: deepseek
+  - color: 'bold #765C98'
+    regex: argon|qwen|qwq|qvq
+  - color: '#527FA8'
+    regex: gemini|gemma
+  - color: '#426F9A'
+    regex: kimi|moonshot
+  - color: '#287F83'
+    regex: glm|chatglm|zhipu
+  - color: '#A94F75'
+    regex: minimax|abab
+  - color: '#AD5D3F'
+    regex: mistral|devstral|codestral|mixtral|llama
+  extended-thinking:
+  - color: '#687F8D'
+    match:
+    - 'off'
+    - none
+  - color: '#687F8D'
+    match: default
+  - color: '#426F9A'
+    match: minimal
+  - color: '#287F83'
+    match: low
+  - color: '#4C805E'
+    match: medium
+  - color: '#93682F'
+    match: high
+  - color: 'bold #AD5D3F'
+    match: xhigh
+  - color: 'bold #AD5D3F'
+    match:
+    - extra_high
+    - extra-high
+    - extra high
+    - very_high
+    - very-high
+  - color: 'bold #B44757'
+    match:
+    - max
+    - maximum
+  extended-tier:
+  - color: 'bold #AD5D3F'
+    match: priority
+  - color: '#4C805E'
+    match: flex
+  - color: '#247F91'
+    match: auto
+  - color: '#687F8D'
+    match:
+    - standard_only
+    - standard-only
+    - standard only
+    - standard
+  - color: '#687F8D'
+    match: default
+  extended-speed:
+  - color: 'bold #AD5D3F'
+    match: ultrafast
+  - color: '#93682F'
+    match: fast
+  - color: '#687F8D'
+    match:
+    - normal
+    - standard
+    - default
+  extended-context:
+  - color: 'bold #93651F'
+    regex: ^(?:[1-9]\d*(?:\.\d+)?\s*M|\d{4,}(?:\.\d+)?\s*K|[1-9]\d{6,}|[1-9]\d{0,2}(?:,\d{3}){2,})$
+  - color: '#93682F'
+    regex: ^(?:0\.[5-9]\d*\s*M|[5-9]\d{2}(?:\.\d+)?\s*K|[5-9]\d{5}|[5-9]\d{2},\d{3})$
+  - color: '#287F83'
+    regex: ^(?:0\.[2-4]\d*\s*M|[2-4]\d{2}(?:\.\d+)?\s*K|[2-4]\d{5}|[2-4]\d{2},\d{3})$
+  - color: '#247F91'
+    regex: ^(?:0\.(?:0(?:6[4-9]\d*|[7-9]\d*)|1\d*)\s*M|(?:6[4-9]|[7-9]\d|1\d{2})(?:\.\d+)?\s*K|(?:6[4-9]|[7-9]\d|1\d{2}),?\d{3})$
+  - color: '#687F8D'
+    match: '*'
+fallback256:
+  chrome: grey42
+  rule: grey84
+  user: grey23
+  image: darkgreen
+  thinking: grey42
+  tool: steelblue
+  ok: darkgreen
+  fail: indianred
+  work: steelblue
+  plan: darkgoldenrod
+  custom: purple
+  review: steelblue
+  selected: bold steelblue
+  heading: bold darkcyan
+  code: grey23
+  codeBg: grey97
+  bg: grey97
+  cardBg: grey97
+  statusBg: grey97
+  composerBg: grey97
+  sidebarBg: grey97
+  selectedBg: grey97
+  userBg: grey97
+  assistantBg: grey97
+  thinkingBg: grey97
+  toolBg: grey97
+  resultBg: grey97
+  errorBg: grey97
+  approvalBg: grey97
+  inlineCodeBg: grey97
+  selectionBg: grey97
+  syntax:
+    keyword: purple
+    string: darkgreen
+    number: darkgoldenrod
+    comment: grey42
+    type: darkcyan
+    function: steelblue
+    operator: grey23
+    punctuation: steelblue
+  diffAdded: darkgreen
+  diffRemoved: indianred
+  diffAddedBg: grey97
+  diffRemovedBg: grey97
+  diffAddedWord: grey97
+  diffRemovedWord: grey97
+  warning: darkgoldenrod
+  muted: grey42
+  accent: steelblue
+  approval:
+    plan: steelblue
+    default: darkcyan
+    edit: darkgoldenrod
+    review: purple
+    audit: indianred
+    full: bold indianred
+  status:
+    input: darkcyan
+    output: purple
+    total: darkgoldenrod
+    path: steelblue
+    tools: darkgreen
+    elapsed: darkgoldenrod
+    agents-running: steelblue
+    scrollbar: grey84
+    scrollbar-thumb: grey42
+    session-cache-input: darkcyan
+    session-cache-hit-rate: darkgreen
+    session-cache-read: darkcyan
+    session-cache-write: purple
+    session-cache-miss: indianred
+    session-cache-miss-rate: indianred
