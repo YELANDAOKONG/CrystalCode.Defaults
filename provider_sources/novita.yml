@@ -99,6 +99,9 @@ novita:
       contextWindow: 1048576
       maxTokens: 131072
       thinking: true
+    # Not listed: Novita's live model list reports context_size 0 for both
+    # ming-image-0.1-design ids, and its docs describe them as image
+    # generation models served through /v1/images/generations.
     moonshotai/kimi-k2.6:
       contextWindow: 262144
       maxTokens: 262144

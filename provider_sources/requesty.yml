@@ -5172,6 +5172,9 @@ requesty:
       - low
       - high
       - max
+    # Not listed: Requesty reports context_window 0 for melious/clef and
+    # melious/clef-flash. The 65536 it publishes for cloudflare/clef and
+    # sference/clef belongs to those endpoints, so it is not copied here.
     melious/deepseek-v4-flash-0731:
       contextWindow: 1000000
       maxTokens: 384000
