@@ -1,0 +1,197 @@
+---
+qwen-intl:
+  protocol: openai
+  baseUri: https://maas.qwencloudapi.com/compatible-mode/v1/
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    qwen4-max:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen4-35b-a3b:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen3.8-max:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - xhigh
+      imageInput: true
+      videoInput: true
+    qwen3.8-max-0902:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - xhigh
+      imageInput: true
+      videoInput: true
+    qwen3.8-flash:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - xhigh
+      imageInput: true
+      videoInput: true
+    qwen3.8-2.4t-a95b:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - xhigh
+      thinkingCanDisable: false
+    qwen3.8-27b:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - xhigh
+      imageInput: true
+      videoInput: true
+    qwen3.7-plus:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen3.7-max:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+    qwen3.7-flash:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen3.8-omni-flash:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      audioInput: true
+      videoInput: true
+    deepseek-v4.1-flash:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+    deepseek-v4.1-flash-1017:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+    deepseek-v4-pro:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+    deepseek-v4-pro-0813:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+    deepseek-v4-flash-0731:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+    glm-5.3:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    glm-5.2:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - minimal
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+    glm-5.1:
+      contextWindow: 200000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - minimal
+      - low
+      - medium
+      - high
+      - xhigh
+    ZHIPU/GLM-5.3:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    ZHIPU/GLM-5.2:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - minimal
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+    ZHIPU/GLM-5.1:
+      contextWindow: 200000
+      maxTokens: 131072
+      thinking: true
+    kimi-k3:
+      contextWindow: 1048576
+      thinking: true
+      thinkingCanDisable: false
+      imageInput: true
+    kimi-k2.7-code:
+      contextWindow: 262144
+      thinking: true
+      thinkingCanDisable: false
+      imageInput: true
+      videoInput: true

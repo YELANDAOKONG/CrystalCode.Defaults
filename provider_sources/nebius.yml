@@ -1,0 +1,118 @@
+---
+nebius:
+  protocol: openai
+  baseUri: https://api.tokenfactory.nebius.com/v1/
+  apiKeyEnvironment: NEBIUS_API_KEY
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    deepseek-ai/DeepSeek-V4-Pro:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+    deepseek-ai/DeepSeek-V4.1-Flash:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+    moonshotai/Kimi-K3:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      thinkingCanDisable: false
+    zai-org/GLM-5.3:
+      contextWindow: 1024000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    MiniMaxAI/MiniMax-M3:
+      contextWindow: 1048576
+      maxTokens: 524288
+      thinking: true
+    nvidia/Nemotron-3-Ultra-550b-a55b:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+    MiniMaxAI/MiniMax-M3.1-Flash:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    NousResearch/Hermes-4-405B:
+      contextWindow: 131072
+      thinking: true
+    Qwen/Qwen3-30B-A3B-Instruct-2507:
+      contextWindow: 262144
+    Qwen/Qwen3.8-27B:
+      contextWindow: 1000000
+      thinking: true
+      imageInput: true
+    deepseek-ai/DeepSeek-V4-Pro-0813:
+      contextWindow: 1048576
+      thinking: true
+    deepseek-ai/DeepSeek-V4.1-Flash-1017:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    deepseek-ai/DeepSeek-V4.1-Flash-1017-fast:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    google/gemma-3-27b-it:
+      contextWindow: 110000
+      imageInput: true
+    meta-models/muse-spark-open:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      videoInput: true
+    moonshotai/Kimi-K3.1-Pro:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B:
+      contextWindow: 262144
+      thinking: true
+    nvidia/Nemotron-3.5-Super-VL:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      videoInput: true
+    nvidia/Nemotron-3_5-Lightning:
+      contextWindow: 1048576
+      thinking: true
+    nvidia/nemotron-3-super-120b-a12b:
+      contextWindow: 262144
+      thinking: true
+    openai/gpt-oss-120b:
+      contextWindow: 131072
+      thinking: true
+    reflection/beam:
+      contextWindow: 1048576
+      thinking: true
+    thinkingmachines/Inkling-2-Small:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    zai-org/GLM-5.2:
+      contextWindow: 1048576
+      thinking: true
+    zai-org/GLM-5.3-Flash:
+      contextWindow: 1024000
+      thinking: true
+      imageInput: true
+    zai-org/GLM-5.4:
+      contextWindow: 1048576
+      thinking: true

@@ -1,0 +1,99 @@
+---
+openrouter-free:
+  protocol: openai
+  baseUri: https://openrouter.ai/api/v1/
+  httpHeaders:
+    HTTP-Referer: https://crystalcode.ink/
+    X-OpenRouter-Title: Crystal Code
+    X-OpenRouter-Categories: cli-agent,ide-extension,personal-agent
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    google/gemma-4-26b-a4b-it:free:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+      imageInput: true
+      videoInput: true
+    google/gemma-4-31b-it:free:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+      imageInput: true
+      videoInput: true
+    liquid/lfm-3-1.7b:free:
+      contextWindow: 262144
+      maxTokens: 8192
+      thinking: true
+      thinkingCanDisable: false
+    nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free:
+      contextWindow: 256000
+      maxTokens: 65536
+      thinking: true
+      imageInput: true
+      audioInput: true
+      videoInput: true
+    nvidia/nemotron-3-ultra-550b-a55b:free:
+      contextWindow: 1000000
+      maxTokens: 65536
+      thinking: true
+      thinkingEfforts:
+      - medium
+      - high
+    nvidia/nemotron-3.5-lightning:free:
+      contextWindow: 1000000
+      maxTokens: 65536
+      thinking: true
+    nvidia/nemotron-3.5-super-vl:free:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    openrouter/free:
+      contextWindow: 200000
+      thinking: true
+      imageInput: true
+    recursive/flint-v1.1:free:
+      contextWindow: 262144
+      maxTokens: 235929
+      thinking: true
+      thinkingCanDisable: false
+    "~recursive/flint-latest:free":
+      contextWindow: 262144
+      maxTokens: 235929
+      thinking: true
+      thinkingCanDisable: false
+    scaledown/toolcall:free:
+      contextWindow: 1000000
+      maxTokens: 900000
+    scaledown/toolcall-fast:free:
+      contextWindow: 100000
+      maxTokens: 90000
+    prime-intellect/intellect-4:free:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    z-ai/glm-5.3:free:
+      contextWindow: 1048576
+      maxTokens: 943718
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    "~z-ai/glm-latest:free":
+      contextWindow: 1048576
+      maxTokens: 943718
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false

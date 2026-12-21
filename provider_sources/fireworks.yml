@@ -1,0 +1,217 @@
+---
+fireworks:
+  protocol: openai
+  baseUri: https://api.fireworks.ai/inference/v1/
+  apiKeyEnvironment: FIREWORKS_API_KEY
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    accounts/fireworks/models/kimi-k3:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/minimax-m3:
+      contextWindow: 524288
+      maxTokens: 524288
+      thinking: true
+    accounts/fireworks/models/deepseek-v4p1-flash:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/deepseek-v4p1-flash-1017:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/deepseek-v4p1-flash-1214:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/gpt-oss-120b:
+      contextWindow: 131072
+      maxTokens: 32768
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      thinkingCanDisable: false
+    accounts/fireworks/models/ember-1:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/glm-5p3:
+      contextWindow: 1048573
+      thinking: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/glm-5p3-flash:
+      contextWindow: 1048573
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/hy4-flash:
+      contextWindow: 524288
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/inkling-2-mini:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/inkling-2-small:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/models/kimi-k3p1-pro:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/minimax-m3p1-flash:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/models/muse-spark-open:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/nemotron-3-ultra-nvfp4:
+      contextWindow: 262144
+      thinking: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b:
+      contextWindow: 262144
+      thinking: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/qwen3p8-2p4t-a95b:
+      contextWindow: 262144
+      thinking: true
+    accounts/fireworks/models/qwen3p8-max:
+      contextWindow: 262144
+      thinking: true
+      imageInput: true
+    accounts/fireworks/models/qwen4-max:
+      contextWindow: 262144
+      thinking: true
+      imageInput: true
+      serviceTiers:
+      - spot
+    accounts/fireworks/models/ultramarine-1-flash-us:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-flash-latest:
+      contextWindow: 1000000
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast:
+      contextWindow: 1000000
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-1017-us:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast:
+      contextWindow: 1000000
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-1214-us:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/deepseek-v4p1-flash-us:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/glm-5p3-fast:
+      contextWindow: 1048572
+      thinking: true
+    accounts/fireworks/routers/glm-5p3-flash-flex:
+      contextWindow: 1048573
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/glm-5p3-flash-us:
+      contextWindow: 1048573
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/glm-5p3-flex:
+      contextWindow: 1048573
+      thinking: true
+    accounts/fireworks/routers/glm-5p3-us:
+      contextWindow: 1048573
+      thinking: true
+    accounts/fireworks/routers/glm-fast-latest:
+      contextWindow: 1048572
+      thinking: true
+    accounts/fireworks/routers/glm-flash-latest:
+      contextWindow: 1048573
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/glm-latest:
+      contextWindow: 1048573
+      thinking: true
+    accounts/fireworks/routers/kimi-fast-latest:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/kimi-k3-fast:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/kimi-k3-us:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/kimi-k3p1-pro-ultrafast:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/kimi-k3p1-pro-us:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/kimi-latest:
+      contextWindow: 1048576
+      thinking: true
+      imageInput: true
+    accounts/fireworks/routers/minimax-latest:
+      contextWindow: 512000
+      thinking: true
+    accounts/fireworks/routers/qwen-max-latest:
+      contextWindow: 262144
+      thinking: true
+      imageInput: true

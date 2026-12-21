@@ -1,0 +1,85 @@
+---
+opencode-free:
+- protocol: openai
+  baseUri: https://opencode.ai/inference/openai/v1/
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    big-pickle:
+      contextWindow: 200000
+      maxTokens: 32000
+      thinking: true
+    deepseek-v4.1-flash-free:
+      contextWindow: 200000
+      maxTokens: 32000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+    iceman-free:
+      contextWindow: 262144
+      maxTokens: 131072
+      thinking: true
+    mimo-v2.6-flash-free:
+      contextWindow: 200000
+      maxTokens: 32000
+      thinking: true
+      imageInput: true
+    nemotron-3.5-lightning-free:
+      contextWindow: 262144
+      maxTokens: 262144
+      thinking: true
+    nemotron-3.5-super-vl-free:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - minimal
+      - low
+      - medium
+      - high
+      - xhigh
+      imageInput: true
+    flint-v1.1-free:
+      contextWindow: 262144
+      maxTokens: 262144
+      thinking: true
+    hy4-flash-free:
+      contextWindow: 1048576
+      maxTokens: 65536
+      thinking: true
+      thinkingEfforts:
+      - none
+      - high
+      imageInput: true
+- protocol: responses
+  baseUri: https://opencode.ai/inference/openai/v1/
+  models:
+    subq-savant-1.4-free:
+      contextWindow: 4194304
+      maxTokens: 4194304
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+      fileInput: true
+    muse-ember-1.1-free:
+      contextWindow: 1048576
+      maxTokens: 270000
+      thinking: true
+      thinkingEfforts:
+      - minimal
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+      videoInput: true
+      fileInput: true
+      textTools: true

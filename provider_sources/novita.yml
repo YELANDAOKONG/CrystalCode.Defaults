@@ -1,0 +1,251 @@
+---
+novita:
+  protocol: openai
+  baseUri: https://api.novita.ai/openai/v1/
+  apiKeyEnvironment: NOVITA_API_KEY
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    deepseek/deepseek-v4.1-flash:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+    deepseek/deepseek-v4-pro-0813:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+    zai-org/glm-5.3:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    zai-org/glm-5.3-flash:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+      videoInput: true
+    xiaomimimo/mimo-v2.6-pro:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      audioInput: true
+      videoInput: true
+    deepseek/deepseek-v4.1-flash-1017:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+      imageInput: true
+    stepfun/step-5-preview:
+      contextWindow: 1000000
+      maxTokens: 64000
+      thinking: true
+      imageInput: true
+      videoInput: true
+    deepseek/deepseek-v4-flash-0731:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+    deepseek/deepseek-v4-pro:
+      contextWindow: 1048576
+      maxTokens: 393216
+      thinking: true
+    inclusionai/ling-3.0-flash:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+    inclusionai/ling-3.0-flash-fin:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+    inclusionai/ling-3.0-flash-sante:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+    inclusionai/ling-3.0-flash-vl:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+      imageInput: true
+      videoInput: true
+    inclusionai/ling-3.1-flash:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+    mindai/macaron-v1-tall:
+      contextWindow: 262144
+      maxTokens: 32768
+      thinking: true
+    mindai/macaron-v1-venti:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+    ming-image-0.1-design:
+      imageInput: true
+      audioInput: true
+      videoInput: true
+    ming-image-0.1-design-layer:
+      imageInput: true
+      audioInput: true
+      videoInput: true
+    moonshotai/kimi-k2.6:
+      contextWindow: 262144
+      maxTokens: 262144
+      thinking: true
+      imageInput: true
+      videoInput: true
+    moonshotai/kimi-k3:
+      contextWindow: 1048576
+      maxTokens: 1048576
+      thinking: true
+      imageInput: true
+      videoInput: true
+    moonshotai/kimi-k3.1-pro:
+      contextWindow: 1048576
+      maxTokens: 1048576
+      thinking: true
+      imageInput: true
+      videoInput: true
+    moonshotai/kimi-k3.1-pro-highspeed:
+      contextWindow: 1048576
+      maxTokens: 1048576
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen-mt-plus:
+      contextWindow: 16384
+      maxTokens: 8192
+    qwen/qwen3-vl-plus:
+      contextWindow: 262000
+      maxTokens: 32000
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen3.5-27b:
+      contextWindow: 262144
+      maxTokens: 65536
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen3.8-2.4t-a95b:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+    qwen/qwen3.8-27b:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen3.8-flash:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen3.8-max:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen4-35b-a3b:
+      contextWindow: 1000000
+      maxTokens: 128000
+      thinking: true
+      imageInput: true
+      videoInput: true
+    qwen/qwen4-max:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+      imageInput: true
+      videoInput: true
+    stepfun/step-3.7-flash:
+      contextWindow: 262144
+      maxTokens: 256000
+      thinking: true
+      imageInput: true
+      videoInput: true
+    stepfun/step-5:
+      contextWindow: 1000000
+      maxTokens: 64000
+      thinking: true
+      imageInput: true
+      videoInput: true
+    tencent/hy3:
+      contextWindow: 262144
+      maxTokens: 262144
+      thinking: true
+    tencent/hy4:
+      contextWindow: 1000000
+      maxTokens: 64000
+      thinking: true
+      imageInput: true
+    tencent/hy4-flash:
+      contextWindow: 1000000
+      maxTokens: 64000
+      thinking: true
+      imageInput: true
+    xiaomimimo/mimo-v2.6-flash:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      audioInput: true
+      videoInput: true
+    zai-org/glm-4.5-air:
+      contextWindow: 131072
+      maxTokens: 98304
+      thinking: true
+    zai-org/glm-4.6:
+      contextWindow: 204800
+      maxTokens: 131072
+      thinking: true
+    zai-org/glm-4.7:
+      contextWindow: 204800
+      maxTokens: 131072
+      thinking: true
+    zai-org/glm-5:
+      contextWindow: 202800
+      maxTokens: 131072
+      thinking: true
+    zai-org/glm-5.1:
+      contextWindow: 204800
+      maxTokens: 131072
+      thinking: true
+    zai-org/glm-5.2:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+    zai-org/glm-5.3-flash-z-ai:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true
+    zai-org/glm-5.3-flashX:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+      videoInput: true

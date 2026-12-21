@@ -4,8 +4,8 @@ This repository holds the default provider and model catalog for [Crystal Code](
 
 ## Source of truth
 
-- Edit `providers/<id>.json`. Each file uses the `providers.json` shape: a top-level key is the provider id, whose value is one entry, or an array of entries when one service exposes several protocols. Name the file after the id, and define each id in one file only.
-- `providers.json` is generated. Never edit it by hand. Regenerate it with `python3 build_providers.py` after every change under `providers/`, and keep both in the same change.
+- Edit `provider_sources/<id>.yml` (or `.yaml`). Each file uses the `providers.json` shape: a top-level key is the provider id, whose value is one entry, or an array of entries when one service exposes several protocols. Name the file after the id, and define each id in one file only.
+- `providers/*.json` and `providers.json` are generated. Never edit them by hand. Run `ruby build_provider_files.rb` to validate the YAML and generate the provider files, then run `python3 build_providers.py` to merge them. Keep the sources and generated files in the same change.
 - Keep the existing key order and two-space indentation. `build_providers.py` keeps provider order stable; a new provider file is appended alphabetically.
 
 ## Where model data comes from
@@ -32,8 +32,11 @@ Take these values from the provider's official documentation, pricing page, or A
 There is no test suite. Before handoff:
 
 ```bash
+ruby build_provider_files.rb
 python3 build_providers.py
-git status --short providers.json providers/
+ruby build_provider_files.rb --check
+python3 validate_providers.py
+git status --short providers.json providers/ provider_sources/
 ```
 
 The build must succeed, and `providers.json` must change only in the entries you edited. Review `git diff providers.json` for unrelated churn.

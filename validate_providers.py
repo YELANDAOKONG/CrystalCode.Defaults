@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -22,6 +23,7 @@ INT32_MAX = (1 << 31) - 1
 INT64_MAX = (1 << 63) - 1
 TOKEN = re.compile(r"[a-z][a-z0-9_-]*")
 PROVIDER_ID = re.compile(r"[a-z0-9_-]+")
+BUILTIN_PROTOCOLS = {"deepseek", "openai", "responses", "anthropic", "gemini", "ollama"}
 THINKING_SENTINELS = {"default", "off", "none"}
 REMOVED_SAMPLING = {"temperature", "topp", "top_p", "topk", "top_k"}
 FILE_HOSTS = {
@@ -77,9 +79,13 @@ def reject_constant(_: str) -> None:
 class CatalogValidator:
     def __init__(self) -> None:
         self.errors: list[str] = []
+        self.warnings: list[str] = []
 
     def error(self, location: str, message: str) -> None:
         self.errors.append(f"{location}: {message}")
+
+    def warn(self, location: str, message: str) -> None:
+        self.warnings.append(f"{location}: {message}")
 
     def decode_pairs(self, value: object, location: str) -> object:
         if isinstance(value, ObjectPairs):
@@ -149,6 +155,8 @@ class CatalogValidator:
                 self.error(f"{path}.protocol", "Expected a built-in protocol or a valid plugin protocol token.")
             elif protocol in protocols:
                 self.error(f"{path}.protocol", "Protocol is configured more than once for this provider.")
+            elif protocol not in BUILTIN_PROTOCOLS:
+                self.warn(f"{path}.protocol", "Plugin protocol; runtime support depends on an installed plugin.")
             protocols.add(protocol)
 
             uri = self.base_uri(fields.get("baseUri"), f"{path}.baseUri")
@@ -164,6 +172,8 @@ class CatalogValidator:
                 self.error(f"{path}.type", "Expected default, key, or authentication.")
             elif integration:
                 self.error(f"{path}.integration", "Only authentication providers can name an integration.")
+            elif not models:
+                self.warn(f"{path}.models", "This endpoint lists no selectable models of its own.")
 
             if normalized(fields.get("tokenLimit")) not in {"", "max_tokens", "max_completion_tokens"}:
                 self.error(f"{path}.tokenLimit", "Expected max_tokens or max_completion_tokens.")
@@ -332,6 +342,23 @@ class CatalogValidator:
                 self.error(path, "Duplicate token after normalization.")
             seen.add(token)
 
+    def validate_source(self, catalog: dict, location: str, owners: dict) -> None:
+        stem = Path(location).stem
+        if not isinstance(catalog, dict) or set(catalog) != {stem}:
+            self.error(location, f"Expected exactly one provider id matching the file stem: {json.dumps(stem)}.")
+        if not isinstance(catalog, dict):
+            return
+        for name, provider in catalog.items():
+            provider_path = member(location, name)
+            provider_id = normalized(name)
+            if not PROVIDER_ID.fullmatch(provider_id):
+                self.error(provider_path, "Provider id must use letters, digits, hyphens, or underscores.")
+            if provider_id in owners:
+                self.error(provider_path, f"Provider id is already defined at {owners[provider_id]}.")
+            else:
+                owners[provider_id] = provider_path
+            self.provider(provider, provider_path)
+
     def validate(self, root: Path) -> int:
         paths = sorted((root / "providers").glob("*.json"))
         if not paths:
@@ -345,19 +372,8 @@ class CatalogValidator:
             if catalog is None:
                 complete_sources = False
                 continue
-            if set(catalog) != {path.stem}:
-                self.error(location, f"Expected exactly one provider id matching the file stem: {json.dumps(path.stem)}.")
-            for name, provider in catalog.items():
-                provider_path = member(location, name)
-                provider_id = normalized(name)
-                if not PROVIDER_ID.fullmatch(provider_id):
-                    self.error(provider_path, "Provider id must use letters, digits, hyphens, or underscores.")
-                if provider_id in owners:
-                    self.error(provider_path, f"Provider id is already defined at {owners[provider_id]}.")
-                else:
-                    owners[provider_id] = provider_path
-                sources[name] = provider
-                self.provider(provider, provider_path)
+            self.validate_source(catalog, location, owners)
+            sources.update(catalog)
 
         generated = self.read(root / "providers.json", "providers.json")
         if generated is not None and complete_sources:
@@ -371,17 +387,46 @@ class CatalogValidator:
                     self.error(location, "Does not match the provider source. Run python3 build_providers.py.")
         return len(sources)
 
+    def validate_stream(self) -> None:
+        try:
+            decoded = json.load(sys.stdin.buffer, object_pairs_hook=ObjectPairs, parse_constant=reject_constant)
+            sources = self.decode_pairs(decoded, "stdin")
+        except (ValueError, RecursionError):
+            self.error("stdin", "Expected strict JSON from the provider file builder.")
+            return
+        if not isinstance(sources, dict) or not sources:
+            self.error("stdin", "Expected a nonempty object keyed by source filename.")
+            return
+        owners = {}
+        for location, catalog in sources.items():
+            self.validate_source(catalog, location, owners)
+
+
+def diagnostic(level: str, message: str, color: int) -> None:
+    prefix = f"{level}:"
+    if sys.stderr.isatty() and "NO_COLOR" not in os.environ and os.environ.get("TERM") != "dumb":
+        prefix = f"\033[{color}m{prefix}\033[0m"
+    print(f"{prefix} {message}", file=sys.stderr)
+
 
 def main() -> int:
-    argparse.ArgumentParser(description=__doc__).parse_args()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source-stream", action="store_true", help="Validate compiled source catalogs from stdin.")
+    args = parser.parse_args()
     validator = CatalogValidator()
-    count = validator.validate(ROOT)
+    if args.source_stream:
+        validator.validate_stream()
+    else:
+        count = validator.validate(ROOT)
+    for warning in validator.warnings:
+        diagnostic("Warning", warning, 33)
     if validator.errors:
         for error in validator.errors:
-            print(error, file=sys.stderr)
+            diagnostic("Error", error, 31)
         print(f"Validation failed: {len(validator.errors)} error(s).", file=sys.stderr)
         return 1
-    print(f"Validated providers.json and {count} provider source files.")
+    if not args.source_stream:
+        print(f"Validated providers.json and {count} provider source files.")
     return 0
 
 

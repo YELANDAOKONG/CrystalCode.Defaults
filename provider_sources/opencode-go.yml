@@ -1,0 +1,296 @@
+---
+opencode-go:
+- protocol: responses
+  baseUri: https://opencode.ai/inference/go/openai/v1/
+  models:
+    gpt-5.6-luna:
+      contextWindow: 1050000
+      contextWindows:
+      - 272000
+      - 1050000
+      maxTokens: 128000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      imageInput: true
+      textTools: true
+    gpt-6-luna:
+      contextWindow: 1050000
+      contextWindows:
+      - 272000
+      - 1050000
+      maxTokens: 128000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      imageInput: true
+      textTools: true
+    grok-4.7:
+      contextWindow: 500000
+      contextWindows:
+      - 200000
+      - 500000
+      maxTokens: 500000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      thinkingCanDisable: false
+      imageInput: true
+      textTools: true
+    subq-savant-1.4-free:
+      contextWindow: 4194304
+      maxTokens: 4194304
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+      fileInput: true
+    muse-ember-1.1:
+      contextWindow: 1048576
+      maxTokens: 270000
+      thinking: true
+      thinkingEfforts:
+      - minimal
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+      videoInput: true
+      fileInput: true
+      textTools: true
+- protocol: anthropic
+  baseUri: https://opencode.ai/inference/go/anthropic/v1/
+  models:
+    claude-haiku-5-5:
+      contextWindow: 1000000
+      contextWindows:
+      - 100000
+      - 1000000
+      maxTokens: 128000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      imageInput: true
+    minimax-m3:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+    qwen3.7-plus:
+      contextWindow: 1000000
+      maxTokens: 65536
+      thinking: true
+      imageInput: true
+    qwen3.8-flash:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      imageInput: true
+    qwen3.8-max:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      imageInput: true
+    qwen4-max:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - xhigh
+      imageInput: true
+      videoInput: true
+- protocol: gemini
+  baseUri: https://opencode.ai/zen/go/v1/
+  models:
+    gemini-4-argon:
+      contextWindow: 1048576
+      maxTokens: 65536
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      thinkingCanDisable: false
+      imageInput: true
+      audioInput: true
+      videoInput: true
+- protocol: openai
+  baseUri: https://opencode.ai/inference/go/openai/v1/
+  replayReasoningContent: true
+  tokenLimit: max_tokens
+  models:
+    deepseek-v4-pro:
+      contextWindow: 1000000
+      maxTokens: 384000
+      thinking: true
+      thinkingEfforts:
+      - high
+      - max
+    deepseek-v4.1-flash:
+      contextWindow: 1000000
+      maxTokens: 384000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+    glm-5.3:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+    glm-5.3-flash:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+    hy4:
+      contextWindow: 1048576
+      maxTokens: 65536
+      thinking: true
+      thinkingEfforts:
+      - high
+      imageInput: true
+    iceman-contributor-free:
+      contextWindow: 262144
+      maxTokens: 131072
+      thinking: true
+    kimi-k3.1-pro:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+    kimi-k3:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+    mimo-v2.6-flash:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+    mimo-v2.6-pro:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      imageInput: true
+    minimax-m3.1-flash:
+      contextWindow: 1000000
+      maxTokens: 512000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      thinkingCanDisable: false
+      imageInput: true
+      videoInput: true
+    longcat-2.5:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+      imageInput: true
+    step-5:
+      contextWindow: 1000000
+      maxTokens: 65536
+      thinking: true
+      imageInput: true
+      videoInput: true
+    hy4-flash:
+      contextWindow: 1048576
+      maxTokens: 65536
+      thinking: true
+      thinkingEfforts:
+      - high
+      imageInput: true
+    beam-contributor:
+      contextWindow: 1048576
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+    glm-5.4:
+      contextWindow: 1000000
+      maxTokens: 131072
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
+      fileInput: true
+    minimax-m4:
+      contextWindow: 1000000
+      maxTokens: 262144
+      thinking: true
+      thinkingEfforts:
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+      imageInput: true
+    deepseek-v4.1-flash-fast:
+      contextWindow: 1000000
+      maxTokens: 384000
+      thinking: true
+      thinkingEfforts:
+      - low
+      - high
+      - max
+      imageInput: true
