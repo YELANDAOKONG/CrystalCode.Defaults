@@ -5172,10 +5172,6 @@ requesty:
       - low
       - high
       - max
-    melious/clef:
-      imageInput: true
-    melious/clef-flash:
-      imageInput: true
     melious/deepseek-v4-flash-0731:
       contextWindow: 1000000
       maxTokens: 384000

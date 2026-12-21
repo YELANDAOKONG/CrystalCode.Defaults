@@ -99,14 +99,6 @@ novita:
       contextWindow: 1048576
       maxTokens: 131072
       thinking: true
-    ming-image-0.1-design:
-      imageInput: true
-      audioInput: true
-      videoInput: true
-    ming-image-0.1-design-layer:
-      imageInput: true
-      audioInput: true
-      videoInput: true
     moonshotai/kimi-k2.6:
       contextWindow: 262144
       maxTokens: 262144
