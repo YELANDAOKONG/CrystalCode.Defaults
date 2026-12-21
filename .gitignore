@@ -33,3 +33,25 @@ fabric.properties
 build/
 temp/
 temp.md
+/compiler/bin/
+/compiler/obj/
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+*.DotSettings.user
+.junie/
+.temp
+TEMP.md
+TEMP.MD
+
+# macOS Finder metadata
+.DS_Store
+._*
+
+.worktree/
+.tree/
+.worktrees/
+.trees/
+
