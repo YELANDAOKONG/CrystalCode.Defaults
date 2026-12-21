@@ -153,9 +153,8 @@ class CatalogValidator:
             protocol = normalized(fields.get("protocol"))
             if len(protocol) > 64 or not TOKEN.fullmatch(protocol):
                 self.error(f"{path}.protocol", "Expected a built-in protocol or a valid plugin protocol token.")
-            elif protocol in protocols:
-                self.error(f"{path}.protocol", "Protocol is configured more than once for this provider.")
-            elif protocol not in BUILTIN_PROTOCOLS:
+            elif protocol not in BUILTIN_PROTOCOLS and protocol not in protocols:
+                # A repeated protocol is legal; each endpoint keeps its own model table.
                 self.warn(f"{path}.protocol", "Plugin protocol; runtime support depends on an installed plugin.")
             protocols.add(protocol)
 
