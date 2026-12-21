@@ -6,4 +6,13 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
     </PropertyGroup>
+    <ItemGroup>
+      <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+      <PackageReference Include="Spectre.Console" Version="0.57.2" />
+      <PackageReference Include="Spectre.Console.Ansi" Version="0.57.2" />
+      <PackageReference Include="Spectre.Console.Cli" Version="0.57.2" />
+      <PackageReference Include="Spectre.Console.Json" Version="0.57.2" />
+      <PackageReference Include="System.Text.Json" Version="11.0.1" />
+      <PackageReference Include="YamlDotNet" Version="18.1.2" />
+    </ItemGroup>
 </Project>
