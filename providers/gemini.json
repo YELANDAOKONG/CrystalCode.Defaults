@@ -42,6 +42,27 @@
           "priority"
         ]
       },
+      "gemini-helium": {
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "thinking": true,
+        "thinkingEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinkingCanDisable": false,
+        "imageInput": true,
+        "audioInput": true,
+        "videoInput": true,
+        "serviceTiers": [
+          "standard",
+          "flex",
+          "priority"
+        ]
+      },
       "gemini-4-hydrogen": {
         "contextWindow": 1048576,
         "maxTokens": 65536,
